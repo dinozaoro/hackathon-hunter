@@ -1,0 +1,27 @@
+{
+  "last_run": "2026-12-26T12:43:55.813Z",
+  "duration_seconds": 7,
+  "sources": {
+    "mlh": {
+      "ok": true,
+      "count": 24,
+      "error": null
+    },
+    "devfolio": {
+      "ok": true,
+      "count": 24,
+      "error": null
+    },
+    "devpost": {
+      "ok": true,
+      "count": 141,
+      "error": null
+    },
+    "presse": {
+      "ok": true,
+      "count": 2,
+      "error": null
+    }
+  },
+  "errors": []
+}
