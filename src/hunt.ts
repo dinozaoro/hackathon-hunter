@@ -5,6 +5,16 @@ import { hackathonSchema, type Found, type Hackathon, type StatusFile } from "./
 
 const foundSchema = hackathonSchema.omit({ found_at: true });
 
+/** Un même thème porte un nom différent selon la source : sans cela, le filtre du site en masque une partie. */
+const THEME_ALIASES: Record<string, string> = {
+  "Machine Learning/AI": "AI",
+  FinTech: "Fintech",
+  Healthcare: "Health",
+  HealthTech: "Health",
+  "Beginner Friendly": "Beginner",
+};
+const unifyThemes = (themes: string[]) => [...new Set(themes.map((t) => THEME_ALIASES[t] ?? t))];
+
 function message(error: unknown): string {
   if (error instanceof z.ZodError) {
     const issue = error.issues[0];
@@ -40,7 +50,7 @@ export async function hunt(
       return check.success;
     });
     status[name] = { ok: true, count: valid.length, error: null };
-    found.push(...valid);
+    found.push(...valid.map((h) => ({ ...h, themes: unifyThemes(h.themes) })));
   }
   return { hackathons: merge(previous, found, now), sources: status, errors };
 }

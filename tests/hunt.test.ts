@@ -84,3 +84,9 @@ test("les hackathons finis depuis plus de 30 jours et les vieux articles expiren
   assert.deepEqual(await later("2027-02-26T00:00:00Z"), ["mlh-a"]);
   assert.deepEqual(await later("2027-03-15T00:00:00Z"), []);
 });
+
+test("les variantes d'un même thème sont regroupées", async () => {
+  const h = event({ themes: ["Machine Learning/AI", "AI", "FinTech", "Web"] });
+  const { hackathons } = await hunt({ mlh: source(h) }, [], NOW);
+  assert.deepEqual(hackathons[0]?.themes, ["AI", "Fintech", "Web"]);
+});
