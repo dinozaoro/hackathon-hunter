@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:44:35.578Z",
+  "updated_at": "2026-12-26T13:03:26.225Z",
   "hackathons": [
     {
       "id": "devfolio-coderave-2",
@@ -229,9 +229,9 @@
       "end_date": "2027-02-05T05:00:00+00:00",
       "registration_deadline": "2027-01-10T18:29:00+00:00",
       "themes": [
-        "FinTech",
+        "Fintech",
         "AI",
-        "HealthTech"
+        "Health"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -341,7 +341,7 @@
       "registration_deadline": "2027-01-09T18:29:00+00:00",
       "themes": [
         "AI",
-        "HealthTech"
+        "Health"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -432,7 +432,7 @@
       "end_date": "2027-01-24T23:59:00+03:00",
       "registration_deadline": "2027-01-24T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended",
         "Social Good"
       ],
@@ -452,7 +452,7 @@
       "end_date": "2027-03-10T23:59:00+03:00",
       "registration_deadline": "2027-03-10T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Education",
         "Social Good"
       ],
@@ -473,7 +473,7 @@
       "registration_deadline": "2028-03-27T23:59:00+03:00",
       "themes": [
         "Low/No Code",
-        "Machine Learning/AI",
+        "AI",
         "Web"
       ],
       "prize": "₹ 100,000",
@@ -494,7 +494,7 @@
       "themes": [
         "Education",
         "Fintech",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "€500",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -512,7 +512,7 @@
       "end_date": "2027-03-28T23:59:00+03:00",
       "registration_deadline": "2027-03-28T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "IoT",
         "Social Good"
       ],
@@ -534,7 +534,7 @@
       "themes": [
         "COVID-19",
         "Health",
-        "Beginner Friendly"
+        "Beginner"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -552,8 +552,8 @@
       "end_date": "2027-01-17T23:59:00+03:00",
       "registration_deadline": "2027-01-17T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Social Good"
       ],
       "prize": "$80,000",
@@ -572,7 +572,7 @@
       "end_date": "2027-01-24T23:59:00+03:00",
       "registration_deadline": "2027-01-24T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Education",
         "Health"
       ],
@@ -592,7 +592,7 @@
       "end_date": "2027-03-07T23:59:00+03:00",
       "registration_deadline": "2027-03-07T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended"
       ],
       "prize": null,
@@ -611,7 +611,7 @@
       "end_date": "2027-02-04T23:59:00+03:00",
       "registration_deadline": "2027-02-04T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Databases",
         "DevOps"
       ],
@@ -671,7 +671,7 @@
       "end_date": "2027-02-21T23:59:00+03:00",
       "registration_deadline": "2027-02-21T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended",
         "Web"
       ],
@@ -691,7 +691,7 @@
       "end_date": "2027-01-18T23:59:00+03:00",
       "registration_deadline": "2027-01-18T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended",
         "Education"
       ],
@@ -713,7 +713,7 @@
       "themes": [
         "Enterprise",
         "IoT",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "$13,000",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -731,8 +731,8 @@
       "end_date": "2027-02-07T23:59:00+03:00",
       "registration_deadline": "2027-02-07T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Social Good"
       ],
       "prize": null,
@@ -751,7 +751,7 @@
       "end_date": "2027-04-25T23:59:00+03:00",
       "registration_deadline": "2027-04-25T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI",
+        "AI",
         "Mobile",
         "Web"
       ],
@@ -772,7 +772,7 @@
       "registration_deadline": "2027-01-15T23:59:00+03:00",
       "themes": [
         "Education",
-        "Machine Learning/AI",
+        "AI",
         "Web"
       ],
       "prize": null,
@@ -792,7 +792,7 @@
       "registration_deadline": "2027-01-14T23:59:00+03:00",
       "themes": [
         "DevOps",
-        "Machine Learning/AI",
+        "AI",
         "Robotic Process Automation"
       ],
       "prize": null,
@@ -811,7 +811,7 @@
       "end_date": "2027-02-21T23:59:00+03:00",
       "registration_deadline": "2027-02-21T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Social Good"
       ],
       "prize": null,
@@ -830,7 +830,7 @@
       "end_date": "2027-02-21T23:59:00+03:00",
       "registration_deadline": "2027-02-21T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended"
       ],
       "prize": null,
@@ -849,7 +849,7 @@
       "end_date": "2027-12-10T23:59:00+03:00",
       "registration_deadline": "2027-12-10T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended",
         "Web"
       ],
@@ -870,7 +870,7 @@
       "registration_deadline": "2027-01-02T23:59:00+03:00",
       "themes": [
         "Music/Art",
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended"
       ],
       "prize": null,
@@ -889,7 +889,7 @@
       "end_date": "2027-03-31T23:59:00+03:00",
       "registration_deadline": "2027-03-31T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "$10,000",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -927,7 +927,7 @@
       "end_date": "2027-04-03T23:59:00+03:00",
       "registration_deadline": "2027-04-03T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI",
+        "AI",
         "Web"
       ],
       "prize": null,
@@ -967,7 +967,7 @@
       "registration_deadline": "2027-01-10T23:59:00+03:00",
       "themes": [
         "Gaming",
-        "Machine Learning/AI",
+        "AI",
         "Social Good"
       ],
       "prize": "$18,221",
@@ -986,7 +986,7 @@
       "end_date": "2027-01-31T23:59:00+03:00",
       "registration_deadline": "2027-01-31T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Productivity",
         "Social Good"
       ],
@@ -1006,7 +1006,7 @@
       "end_date": "2027-02-07T23:59:00+03:00",
       "registration_deadline": "2027-02-07T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Social Good",
         "Open Ended"
       ],
@@ -1044,7 +1044,7 @@
       "end_date": "2027-03-07T23:59:00+03:00",
       "registration_deadline": "2027-03-07T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Social Good"
       ],
       "prize": null,
@@ -1063,7 +1063,7 @@
       "end_date": "2027-03-02T23:59:00+03:00",
       "registration_deadline": "2027-03-02T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Design",
         "Education"
       ],
@@ -1083,7 +1083,7 @@
       "end_date": "2027-03-15T23:59:00+03:00",
       "registration_deadline": "2027-03-15T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended",
         "Productivity"
       ],
@@ -1103,8 +1103,8 @@
       "end_date": "2027-10-24T23:59:00+03:00",
       "registration_deadline": "2027-10-24T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Quantum"
       ],
       "prize": "$250",
@@ -1125,7 +1125,7 @@
       "themes": [
         "Databases",
         "Gaming",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "$25,000",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -1143,8 +1143,8 @@
       "end_date": "2027-02-13T23:59:00+03:00",
       "registration_deadline": "2027-02-13T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI"
+        "Beginner",
+        "AI"
       ],
       "prize": "$10,000",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -1162,7 +1162,7 @@
       "end_date": "2027-02-12T23:59:00+03:00",
       "registration_deadline": "2027-02-12T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI",
+        "AI",
         "Open Ended",
         "Productivity"
       ],
@@ -1182,7 +1182,7 @@
       "end_date": "2027-02-21T23:59:00+03:00",
       "registration_deadline": "2027-02-21T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Music/Art",
         "Productivity"
       ],
@@ -1202,7 +1202,7 @@
       "end_date": "2027-02-06T23:59:00+03:00",
       "registration_deadline": "2027-02-06T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI",
+        "AI",
         "Web",
         "Enterprise"
       ],
@@ -1224,7 +1224,7 @@
       "themes": [
         "DevOps",
         "Enterprise",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "$12,500",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -1242,7 +1242,7 @@
       "end_date": "2026-12-31T23:59:00+03:00",
       "registration_deadline": "2026-12-31T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Cybersecurity",
         "Education"
       ],
@@ -1262,9 +1262,9 @@
       "end_date": "2026-12-26T23:59:00+03:00",
       "registration_deadline": "2026-12-26T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "IoT",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "$CAD 1,050",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -1282,7 +1282,7 @@
       "end_date": "2027-03-27T23:59:00+03:00",
       "registration_deadline": "2027-03-27T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended"
       ],
       "prize": "$250",
@@ -1301,7 +1301,7 @@
       "end_date": "2027-03-26T23:59:00+03:00",
       "registration_deadline": "2027-03-26T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Education",
         "Social Good"
       ],
@@ -1321,8 +1321,8 @@
       "end_date": "2027-02-13T23:59:00+03:00",
       "registration_deadline": "2027-02-13T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Social Good"
       ],
       "prize": "$10,200",
@@ -1342,7 +1342,7 @@
       "registration_deadline": "2027-01-24T23:59:00+03:00",
       "themes": [
         "Enterprise",
-        "Machine Learning/AI",
+        "AI",
         "Social Good"
       ],
       "prize": "$10,000",
@@ -1362,7 +1362,7 @@
       "registration_deadline": "2027-02-01T23:59:00+03:00",
       "themes": [
         "Quantum",
-        "Beginner Friendly",
+        "Beginner",
         "Social Good"
       ],
       "prize": "$3,000",
@@ -1382,7 +1382,7 @@
       "registration_deadline": "2027-01-11T23:59:00+03:00",
       "themes": [
         "Education",
-        "Machine Learning/AI",
+        "AI",
         "Social Good"
       ],
       "prize": null,
@@ -1402,7 +1402,7 @@
       "registration_deadline": "2027-02-01T23:59:00+03:00",
       "themes": [
         "AR/VR",
-        "Machine Learning/AI",
+        "AI",
         "Web"
       ],
       "prize": "$66,000",
@@ -1421,7 +1421,7 @@
       "end_date": "2027-01-25T23:59:00+03:00",
       "registration_deadline": "2027-01-25T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI",
+        "AI",
         "Communication",
         "Voice skills"
       ],
@@ -1443,7 +1443,7 @@
       "themes": [
         "Databases",
         "Web",
-        "Beginner Friendly"
+        "Beginner"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -1461,7 +1461,7 @@
       "end_date": "2027-02-28T23:59:00+03:00",
       "registration_deadline": "2027-02-28T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Cybersecurity",
         "Design"
       ],
@@ -1482,7 +1482,7 @@
       "registration_deadline": "2027-01-31T23:59:00+03:00",
       "themes": [
         "DevOps",
-        "Machine Learning/AI",
+        "AI",
         "Web"
       ],
       "prize": "₹ 1,000",
@@ -1501,7 +1501,7 @@
       "end_date": "2027-06-26T23:59:00+03:00",
       "registration_deadline": "2027-06-26T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Health",
         "Open Ended"
       ],
@@ -1521,7 +1521,7 @@
       "end_date": "2027-03-20T23:59:00+03:00",
       "registration_deadline": "2027-03-20T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended",
         "Social Good"
       ],
@@ -1541,8 +1541,8 @@
       "end_date": "2027-03-14T23:59:00+03:00",
       "registration_deadline": "2027-03-14T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Social Good"
       ],
       "prize": "$250",
@@ -1561,7 +1561,7 @@
       "end_date": "2027-01-11T23:59:00+03:00",
       "registration_deadline": "2027-01-11T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI",
+        "AI",
         "Web",
         "Social Good"
       ],
@@ -1582,7 +1582,7 @@
       "registration_deadline": "2027-02-21T23:59:00+03:00",
       "themes": [
         "Databases",
-        "Machine Learning/AI",
+        "AI",
         "Web"
       ],
       "prize": "$300",
@@ -1601,9 +1601,9 @@
       "end_date": "2027-01-15T23:59:00+03:00",
       "registration_deadline": "2027-01-15T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Health",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -1621,7 +1621,7 @@
       "end_date": "2027-03-07T23:59:00+03:00",
       "registration_deadline": "2027-03-07T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Social Good"
       ],
       "prize": "$500",
@@ -1640,7 +1640,7 @@
       "end_date": "2027-03-21T23:59:00+03:00",
       "registration_deadline": "2027-03-21T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI",
+        "AI",
         "Mobile",
         "Web"
       ],
@@ -1661,7 +1661,7 @@
       "registration_deadline": "2026-12-28T23:59:00+03:00",
       "themes": [
         "Open Ended",
-        "Beginner Friendly",
+        "Beginner",
         "Low/No Code"
       ],
       "prize": "$500",
@@ -1682,7 +1682,7 @@
       "themes": [
         "Education",
         "Health",
-        "Beginner Friendly"
+        "Beginner"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -1700,7 +1700,7 @@
       "end_date": "2027-01-02T23:59:00+03:00",
       "registration_deadline": "2027-01-02T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Health",
         "Social Good"
       ],
@@ -1720,7 +1720,7 @@
       "end_date": "2027-04-17T23:59:00+03:00",
       "registration_deadline": "2027-04-17T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Cybersecurity",
         "Web"
       ],
@@ -1740,7 +1740,7 @@
       "end_date": "2027-02-07T23:59:00+03:00",
       "registration_deadline": "2027-02-07T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly"
+        "Beginner"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -1758,9 +1758,9 @@
       "end_date": "2027-01-17T23:59:00+03:00",
       "registration_deadline": "2027-01-17T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "IoT",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -1780,7 +1780,7 @@
       "themes": [
         "IoT",
         "Low/No Code",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "$12,500",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -1816,7 +1816,7 @@
       "end_date": "2027-03-21T23:59:00+03:00",
       "registration_deadline": "2027-03-21T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Design",
         "Open Ended"
       ],
@@ -1856,7 +1856,7 @@
       "end_date": "2027-04-11T23:59:00+03:00",
       "registration_deadline": "2027-04-11T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended"
       ],
       "prize": null,
@@ -1875,7 +1875,7 @@
       "end_date": "2027-01-25T23:59:00+03:00",
       "registration_deadline": "2027-01-25T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Education",
         "Social Good"
       ],
@@ -1895,7 +1895,7 @@
       "end_date": "2027-03-07T23:59:00+03:00",
       "registration_deadline": "2027-03-07T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Databases",
         "Web"
       ],
@@ -1915,9 +1915,9 @@
       "end_date": "2027-04-11T23:59:00+03:00",
       "registration_deadline": "2027-04-11T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Databases",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "$100",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -1935,7 +1935,7 @@
       "end_date": "2027-02-24T23:59:00+03:00",
       "registration_deadline": "2027-02-24T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended",
         "Social Good"
       ],
@@ -1955,8 +1955,8 @@
       "end_date": "2027-07-11T23:59:00+03:00",
       "registration_deadline": "2027-07-11T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Open Ended"
       ],
       "prize": null,
@@ -1976,7 +1976,7 @@
       "registration_deadline": "2027-04-30T23:59:00+03:00",
       "themes": [
         "Cybersecurity",
-        "Machine Learning/AI",
+        "AI",
         "Web"
       ],
       "prize": null,
@@ -1995,8 +1995,8 @@
       "end_date": "2027-03-11T23:59:00+03:00",
       "registration_deadline": "2027-03-11T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI",
-        "Beginner Friendly",
+        "AI",
+        "Beginner",
         "Robotic Process Automation"
       ],
       "prize": "$50,000",
@@ -2015,7 +2015,7 @@
       "end_date": "2027-03-01T23:59:00+03:00",
       "registration_deadline": "2027-03-01T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Design",
         "Open Ended"
       ],
@@ -2035,8 +2035,8 @@
       "end_date": "2027-02-01T23:59:00+03:00",
       "registration_deadline": "2027-02-01T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Productivity"
       ],
       "prize": null,
@@ -2056,7 +2056,7 @@
       "registration_deadline": "2026-12-29T23:59:00+03:00",
       "themes": [
         "Education",
-        "Machine Learning/AI",
+        "AI",
         "Open Ended"
       ],
       "prize": "$500",
@@ -2075,7 +2075,7 @@
       "end_date": "2027-03-21T23:59:00+03:00",
       "registration_deadline": "2027-03-21T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended"
       ],
       "prize": null,
@@ -2095,8 +2095,8 @@
       "registration_deadline": "2027-01-21T23:59:00+03:00",
       "themes": [
         "AR/VR",
-        "Beginner Friendly",
-        "Machine Learning/AI"
+        "Beginner",
+        "AI"
       ],
       "prize": "$5,000",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -2114,7 +2114,7 @@
       "end_date": "2026-12-31T23:59:00+03:00",
       "registration_deadline": "2026-12-31T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI",
+        "AI",
         "Open Ended",
         "Web"
       ],
@@ -2135,7 +2135,7 @@
       "registration_deadline": "2027-02-12T23:59:00+03:00",
       "themes": [
         "AR/VR",
-        "Machine Learning/AI",
+        "AI",
         "Open Ended"
       ],
       "prize": "$4,590",
@@ -2154,7 +2154,7 @@
       "end_date": "2026-12-31T23:59:00+03:00",
       "registration_deadline": "2026-12-31T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Low/No Code",
         "Open Ended"
       ],
@@ -2174,7 +2174,7 @@
       "end_date": "2027-04-11T23:59:00+03:00",
       "registration_deadline": "2027-04-11T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "IoT",
         "Open Ended"
       ],
@@ -2194,7 +2194,7 @@
       "end_date": "2026-12-27T23:59:00+03:00",
       "registration_deadline": "2026-12-27T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI",
+        "AI",
         "Mobile",
         "Web"
       ],
@@ -2214,7 +2214,7 @@
       "end_date": "2027-01-08T23:59:00+03:00",
       "registration_deadline": "2027-01-08T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Web",
         "Design"
       ],
@@ -2234,8 +2234,8 @@
       "end_date": "2026-12-28T23:59:00+03:00",
       "registration_deadline": "2026-12-28T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Social Good"
       ],
       "prize": null,
@@ -2254,9 +2254,9 @@
       "end_date": "2026-12-27T23:59:00+03:00",
       "registration_deadline": "2026-12-27T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Fintech",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -2274,8 +2274,8 @@
       "end_date": "2026-12-27T23:59:00+03:00",
       "registration_deadline": "2026-12-27T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Social Good"
       ],
       "prize": null,
@@ -2294,8 +2294,8 @@
       "end_date": "2027-02-28T23:59:00+03:00",
       "registration_deadline": "2027-02-28T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Open Ended"
       ],
       "prize": null,
@@ -2314,8 +2314,8 @@
       "end_date": "2027-02-07T23:59:00+03:00",
       "registration_deadline": "2027-02-07T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Productivity"
       ],
       "prize": null,
@@ -2334,8 +2334,8 @@
       "end_date": "2027-01-14T23:59:00+03:00",
       "registration_deadline": "2027-01-14T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Open Ended"
       ],
       "prize": null,
@@ -2354,7 +2354,7 @@
       "end_date": "2027-02-01T23:59:00+03:00",
       "registration_deadline": "2027-02-01T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Social Good"
       ],
       "prize": null,
@@ -2375,7 +2375,7 @@
       "themes": [
         "Blockchain",
         "Fintech",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "$CAD 2,223",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -2394,8 +2394,8 @@
       "registration_deadline": "2027-01-17T23:59:00+03:00",
       "themes": [
         "Health",
-        "Machine Learning/AI",
-        "Beginner Friendly"
+        "AI",
+        "Beginner"
       ],
       "prize": "$98,382",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -2413,8 +2413,8 @@
       "end_date": "2026-12-27T23:59:00+03:00",
       "registration_deadline": "2026-12-27T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Social Good"
       ],
       "prize": "$33,001",
@@ -2435,7 +2435,7 @@
       "themes": [
         "Cybersecurity",
         "E-commerce/Retail",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "₹ 65,000",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -2453,7 +2453,7 @@
       "end_date": "2026-12-26T23:59:00+03:00",
       "registration_deadline": "2026-12-26T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Education",
         "Health"
       ],
@@ -2473,9 +2473,9 @@
       "end_date": "2026-12-30T23:59:00+03:00",
       "registration_deadline": "2026-12-30T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Health",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -2511,9 +2511,9 @@
       "end_date": "2027-01-10T23:59:00+03:00",
       "registration_deadline": "2027-01-10T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Fintech",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -2531,7 +2531,7 @@
       "end_date": "2027-01-10T23:59:00+03:00",
       "registration_deadline": "2027-01-10T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Design",
         "Lifehacks"
       ],
@@ -2551,7 +2551,7 @@
       "end_date": "2026-12-31T23:59:00+03:00",
       "registration_deadline": "2026-12-31T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "$1,000",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -2569,7 +2569,7 @@
       "end_date": "2026-12-27T23:59:00+03:00",
       "registration_deadline": "2026-12-27T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Education",
         "Low/No Code"
       ],
@@ -2589,9 +2589,9 @@
       "end_date": "2027-01-22T23:59:00+03:00",
       "registration_deadline": "2027-01-22T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Web",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -2609,8 +2609,8 @@
       "end_date": "2027-02-01T23:59:00+03:00",
       "registration_deadline": "2027-02-01T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Social Good"
       ],
       "prize": null,
@@ -2629,7 +2629,7 @@
       "end_date": "2027-01-31T23:59:00+03:00",
       "registration_deadline": "2027-01-31T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI",
+        "AI",
         "Mobile",
         "Web"
       ],
@@ -2650,7 +2650,7 @@
       "registration_deadline": "2027-01-19T23:59:00+03:00",
       "themes": [
         "Databases",
-        "Machine Learning/AI",
+        "AI",
         "Robotic Process Automation"
       ],
       "prize": "₹ 50,000",
@@ -2669,7 +2669,7 @@
       "end_date": "2027-03-13T23:59:00+03:00",
       "registration_deadline": "2027-03-13T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Education",
         "Social Good"
       ],
@@ -2709,8 +2709,8 @@
       "end_date": "2026-12-27T23:59:00+03:00",
       "registration_deadline": "2026-12-27T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Open Ended"
       ],
       "prize": "$25,563",
@@ -2729,7 +2729,7 @@
       "end_date": "2027-01-31T23:59:00+03:00",
       "registration_deadline": "2027-01-31T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Design",
         "Open Ended"
       ],
@@ -2770,7 +2770,7 @@
       "registration_deadline": "2027-01-04T23:59:00+03:00",
       "themes": [
         "Low/No Code",
-        "Machine Learning/AI",
+        "AI",
         "Serverless"
       ],
       "prize": "₹ 30,000",
@@ -2789,7 +2789,7 @@
       "end_date": "2027-02-01T23:59:00+03:00",
       "registration_deadline": "2027-02-01T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Social Good",
         "DevOps"
       ],
@@ -2809,7 +2809,7 @@
       "end_date": "2027-01-04T23:59:00+03:00",
       "registration_deadline": "2027-01-04T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Cybersecurity",
         "Social Good"
       ],
@@ -2830,7 +2830,7 @@
       "registration_deadline": "2027-01-25T23:59:00+03:00",
       "themes": [
         "AR/VR",
-        "Machine Learning/AI",
+        "AI",
         "Design"
       ],
       "prize": "$2,500",
@@ -2850,7 +2850,7 @@
       "registration_deadline": "2027-06-17T23:59:00+03:00",
       "themes": [
         "Health",
-        "Beginner Friendly",
+        "Beginner",
         "Low/No Code"
       ],
       "prize": null,
@@ -2869,7 +2869,7 @@
       "end_date": "2027-01-05T23:59:00+03:00",
       "registration_deadline": "2027-01-05T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Databases",
         "Gaming"
       ],
@@ -2889,7 +2889,7 @@
       "end_date": "2027-01-30T23:59:00+03:00",
       "registration_deadline": "2027-01-30T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Design",
         "Open Ended"
       ],
@@ -2909,7 +2909,7 @@
       "end_date": "2027-03-15T23:59:00+03:00",
       "registration_deadline": "2027-03-15T23:59:00+03:00",
       "themes": [
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -2927,7 +2927,7 @@
       "end_date": "2026-12-26T23:59:00+03:00",
       "registration_deadline": "2026-12-26T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Cybersecurity",
         "Low/No Code"
       ],
@@ -2947,7 +2947,7 @@
       "end_date": "2027-03-16T23:59:00+03:00",
       "registration_deadline": "2027-03-16T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Education",
         "Gaming"
       ],
@@ -2967,7 +2967,7 @@
       "end_date": "2028-01-09T23:59:00+03:00",
       "registration_deadline": "2028-01-09T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Education",
         "Open Ended"
       ],
@@ -2987,7 +2987,7 @@
       "end_date": "2027-02-01T23:59:00+03:00",
       "registration_deadline": "2027-02-01T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Low/No Code",
         "Open Ended"
       ],
@@ -3007,7 +3007,7 @@
       "end_date": "2027-04-10T23:59:00+03:00",
       "registration_deadline": "2027-04-10T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Education",
         "Social Good"
       ],
@@ -3027,9 +3027,9 @@
       "end_date": "2027-03-20T23:59:00+03:00",
       "registration_deadline": "2027-03-20T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Low/No Code",
-        "Machine Learning/AI"
+        "AI"
       ],
       "prize": "$25",
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -3047,8 +3047,8 @@
       "end_date": "2027-01-19T23:59:00+03:00",
       "registration_deadline": "2027-01-19T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
+        "Beginner",
+        "AI",
         "Social Good"
       ],
       "prize": "$67,391",
@@ -3068,7 +3068,7 @@
       "registration_deadline": "2027-01-17T23:59:00+03:00",
       "themes": [
         "IoT",
-        "Machine Learning/AI",
+        "AI",
         "Web"
       ],
       "prize": "₹ 1,800,000",
@@ -3087,7 +3087,7 @@
       "end_date": "2027-01-24T23:59:00+03:00",
       "registration_deadline": "2027-01-24T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Design",
         "Music/Art"
       ],
@@ -3107,7 +3107,7 @@
       "end_date": "2027-02-04T23:59:00+03:00",
       "registration_deadline": "2027-02-04T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Gaming",
         "Web"
       ],
@@ -3127,7 +3127,7 @@
       "end_date": "2027-01-03T23:59:00+03:00",
       "registration_deadline": "2027-01-03T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Low/No Code",
         "Social Good"
       ],
@@ -3147,7 +3147,7 @@
       "end_date": "2027-03-06T23:59:00+03:00",
       "registration_deadline": "2027-03-06T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Design",
         "Mobile"
       ],
@@ -3167,7 +3167,7 @@
       "end_date": "2027-01-17T23:59:00+03:00",
       "registration_deadline": "2027-01-17T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Open Ended",
         "Social Good"
       ],
@@ -3256,7 +3256,7 @@
       "end_date": "2027-01-10T21:00:00Z",
       "registration_deadline": "2027-01-10T23:59:00+03:00",
       "themes": [
-        "Beginner Friendly",
+        "Beginner",
         "Blockchain",
         "Open Ended"
       ],
@@ -3294,7 +3294,7 @@
       "themes": [
         "Hardware",
         "AI",
-        "Healthcare",
+        "Health",
         "Beginner",
         "Cybersecurity"
       ],
@@ -3403,7 +3403,7 @@
       "themes": [
         "Hardware",
         "AI",
-        "Healthcare"
+        "Health"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
