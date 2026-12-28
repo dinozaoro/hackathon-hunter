@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:04:58.209Z",
+  "updated_at": "2026-12-28T11:12:55.110Z",
   "hackathons": [
     {
       "id": "devfolio-coderave-2",
@@ -53,6 +53,26 @@
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "devfolio-duhacks6",
+      "name": "DUHacks 6.0",
+      "url": "https://duhacks6.tech/",
+      "source": "devfolio",
+      "online": false,
+      "city": null,
+      "country": null,
+      "start_date": "2027-03-13T03:30:00+00:00",
+      "end_date": "2027-03-14T13:00:00+00:00",
+      "registration_deadline": "2027-02-27T18:30:00+00:00",
+      "themes": [
+        "Fintech",
+        "AI",
+        "Health"
+      ],
+      "prize": null,
+      "found_at": "2026-12-28T11:12:55.110Z",
       "needs_review": false
     },
     {
@@ -219,7 +239,7 @@
     },
     {
       "id": "devfolio-hacktonix-27",
-      "name": "Hacktonix '27",
+      "name": "Hacktonix'27",
       "url": "https://hacktonix-27.devfolio.co",
       "source": "devfolio",
       "online": false,
@@ -253,6 +273,24 @@
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "devfolio-horizonfest2027",
+      "name": "HorizonFest 2027",
+      "url": "https://horizonfest2027.devfolio.co",
+      "source": "devfolio",
+      "online": false,
+      "city": null,
+      "country": null,
+      "start_date": "2027-01-01T02:15:00+00:00",
+      "end_date": "2027-01-02T00:15:00+00:00",
+      "registration_deadline": "2026-12-30T06:15:00+00:00",
+      "themes": [
+        "No Restrictions"
+      ],
+      "prize": null,
+      "found_at": "2026-12-28T11:12:55.110Z",
       "needs_review": false
     },
     {
@@ -1413,9 +1451,9 @@
       "online": true,
       "city": null,
       "country": null,
-      "start_date": "2027-01-08T00:00:00+03:00",
-      "end_date": "2027-01-11T23:59:00+03:00",
-      "registration_deadline": "2027-01-11T23:59:00+03:00",
+      "start_date": "2027-01-20T00:00:00+03:00",
+      "end_date": "2027-01-24T23:59:00+03:00",
+      "registration_deadline": "2027-01-24T23:59:00+03:00",
       "themes": [
         "Education",
         "AI",
@@ -1740,7 +1778,7 @@
         "Health",
         "Social Good"
       ],
-      "prize": "$CAD 1,540",
+      "prize": "$CAD 1,900",
       "found_at": "2026-12-26T12:43:39.530Z",
       "needs_review": false
     },
@@ -1869,8 +1907,8 @@
       "city": null,
       "country": null,
       "start_date": "2026-12-02T00:00:00+03:00",
-      "end_date": "2026-12-27T23:59:00+03:00",
-      "registration_deadline": "2026-12-27T23:59:00+03:00",
+      "end_date": "2026-12-28T23:59:00+03:00",
+      "registration_deadline": "2026-12-28T23:59:00+03:00",
       "themes": [
         "Enterprise",
         "Low/No Code",
@@ -2080,6 +2118,26 @@
       "needs_review": false
     },
     {
+      "id": "devpost-32219",
+      "name": "Hack McWiCS 2027",
+      "url": "https://hack-mcwics-2027.devpost.com/",
+      "source": "devpost",
+      "online": false,
+      "city": "L.M. Trottier Building",
+      "country": null,
+      "start_date": "2027-02-06T00:00:00+03:00",
+      "end_date": "2027-02-07T23:59:00+03:00",
+      "registration_deadline": "2027-02-07T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "Design",
+        "Open Ended"
+      ],
+      "prize": "$CAD 800",
+      "found_at": "2026-12-28T11:12:55.110Z",
+      "needs_review": false
+    },
+    {
       "id": "devpost-32228",
       "name": "ConstructEd 2026",
       "url": "https://constructed-2026.devpost.com/",
@@ -2246,9 +2304,9 @@
       "online": true,
       "city": null,
       "country": null,
-      "start_date": "2027-01-01T00:00:00+03:00",
-      "end_date": "2027-01-08T23:59:00+03:00",
-      "registration_deadline": "2027-01-08T23:59:00+03:00",
+      "start_date": "2027-01-24T00:00:00+03:00",
+      "end_date": "2027-01-30T23:59:00+03:00",
+      "registration_deadline": "2027-01-30T23:59:00+03:00",
       "themes": [
         "Beginner",
         "Web",
@@ -2515,6 +2573,26 @@
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32338",
+      "name": "BrewHacks 2027",
+      "url": "https://brewhacks-2027.devpost.com/",
+      "source": "devpost",
+      "online": true,
+      "city": null,
+      "country": null,
+      "start_date": "2027-01-23T00:00:00+03:00",
+      "end_date": "2027-01-23T23:59:00+03:00",
+      "registration_deadline": "2027-01-23T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "Low/No Code",
+        "IoT"
+      ],
+      "prize": null,
+      "found_at": "2026-12-28T11:12:55.110Z",
       "needs_review": false
     },
     {
@@ -3229,6 +3307,46 @@
       ],
       "prize": null,
       "found_at": "2026-12-27T10:04:58.209Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32484",
+      "name": "CODE-A-THON 2.0",
+      "url": "https://code-a-thon-2-0.devpost.com/",
+      "source": "devpost",
+      "online": false,
+      "city": "Knowledge Institute of Technology (KIOT)",
+      "country": null,
+      "start_date": "2027-01-06T00:00:00+03:00",
+      "end_date": "2027-01-07T23:59:00+03:00",
+      "registration_deadline": "2027-01-07T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "Open Ended",
+        "Web"
+      ],
+      "prize": null,
+      "found_at": "2026-12-28T11:12:55.110Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32486",
+      "name": "Devsprint",
+      "url": "https://devsprint.devpost.com/",
+      "source": "devpost",
+      "online": true,
+      "city": null,
+      "country": null,
+      "start_date": "2027-02-07T00:00:00+03:00",
+      "end_date": "2027-02-27T23:59:00+03:00",
+      "registration_deadline": "2027-02-27T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "Open Ended",
+        "Web"
+      ],
+      "prize": null,
+      "found_at": "2026-12-28T11:12:55.110Z",
       "needs_review": false
     },
     {
