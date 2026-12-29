@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:12:55.110Z",
+  "updated_at": "2026-12-29T10:46:15.506Z",
   "hackathons": [
     {
       "id": "devfolio-coderave-2",
@@ -38,6 +38,24 @@
       "needs_review": false
     },
     {
+      "id": "devfolio-devnexus-3",
+      "name": "DevNexus Vidisha",
+      "url": "https://devnexus-3.devfolio.co",
+      "source": "devfolio",
+      "online": false,
+      "city": null,
+      "country": null,
+      "start_date": "2027-01-24T04:30:00+00:00",
+      "end_date": "2027-01-24T11:30:00+00:00",
+      "registration_deadline": "2027-01-15T18:29:00+00:00",
+      "themes": [
+        "No Restrictions"
+      ],
+      "prize": null,
+      "found_at": "2026-12-29T10:46:15.506Z",
+      "needs_review": false
+    },
+    {
       "id": "devfolio-doubleslash5",
       "name": "doubleSlash 5.0",
       "url": "https://doubleslash5.ieee-jaduniv.in/",
@@ -65,11 +83,9 @@
       "country": null,
       "start_date": "2027-03-13T03:30:00+00:00",
       "end_date": "2027-03-14T13:00:00+00:00",
-      "registration_deadline": "2027-02-27T18:30:00+00:00",
+      "registration_deadline": "2027-01-27T18:30:00+00:00",
       "themes": [
-        "Fintech",
-        "AI",
-        "Health"
+        "No Restrictions"
       ],
       "prize": null,
       "found_at": "2026-12-28T11:12:55.110Z",
@@ -229,7 +245,7 @@
       "country": null,
       "start_date": "2027-02-05T02:30:00+00:00",
       "end_date": "2027-02-06T14:30:00+00:00",
-      "registration_deadline": "2026-12-28T18:29:00+00:00",
+      "registration_deadline": "2026-12-29T18:29:00+00:00",
       "themes": [
         "No Restrictions"
       ],
@@ -789,7 +805,7 @@
         "IoT",
         "AI"
       ],
-      "prize": "$13,000",
+      "prize": "$15,000",
       "found_at": "2026-12-26T12:43:39.530Z",
       "needs_review": false
     },
@@ -1104,6 +1120,26 @@
       ],
       "prize": "$1,000",
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-31346",
+      "name": "Hack the Concrete Jungle: Detroit — Mobility + Manufacturing",
+      "url": "https://htcj-detroit.devpost.com/",
+      "source": "devpost",
+      "online": false,
+      "city": "Hybrid: Detroit + Online (pending)",
+      "country": null,
+      "start_date": "2027-01-18T00:00:00+03:00",
+      "end_date": "2027-01-24T23:59:00+03:00",
+      "registration_deadline": "2027-01-24T23:59:00+03:00",
+      "themes": [
+        "IoT",
+        "AI",
+        "Robotic Process Automation"
+      ],
+      "prize": null,
+      "found_at": "2026-12-29T10:46:15.506Z",
       "needs_review": false
     },
     {
@@ -1907,8 +1943,8 @@
       "city": null,
       "country": null,
       "start_date": "2026-12-02T00:00:00+03:00",
-      "end_date": "2026-12-28T23:59:00+03:00",
-      "registration_deadline": "2026-12-28T23:59:00+03:00",
+      "end_date": "2026-12-29T23:59:00+03:00",
+      "registration_deadline": "2026-12-29T23:59:00+03:00",
       "themes": [
         "Enterprise",
         "Low/No Code",
@@ -2232,7 +2268,7 @@
         "AI",
         "Open Ended"
       ],
-      "prize": "$4,590",
+      "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
       "needs_review": false
     },
@@ -2641,9 +2677,9 @@
       "online": true,
       "city": null,
       "country": null,
-      "start_date": "2027-01-08T00:00:00+03:00",
-      "end_date": "2027-01-10T23:59:00+03:00",
-      "registration_deadline": "2027-01-10T23:59:00+03:00",
+      "start_date": "2027-01-22T00:00:00+03:00",
+      "end_date": "2027-01-24T23:59:00+03:00",
+      "registration_deadline": "2027-01-24T23:59:00+03:00",
       "themes": [
         "Beginner",
         "Design",
@@ -3347,6 +3383,26 @@
       ],
       "prize": null,
       "found_at": "2026-12-28T11:12:55.110Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32492",
+      "name": "Hack the Concrete Jungle: Las Vegas — CES 2027 Black Tech, AI & Business",
+      "url": "https://htcj-las-vegas.devpost.com/",
+      "source": "devpost",
+      "online": false,
+      "city": "Hybrid: Las Vegas + Online (TBC)",
+      "country": null,
+      "start_date": "2027-01-03T00:00:00+03:00",
+      "end_date": "2027-01-10T23:59:00+03:00",
+      "registration_deadline": "2027-01-10T23:59:00+03:00",
+      "themes": [
+        "Fintech",
+        "AI",
+        "Social Good"
+      ],
+      "prize": null,
+      "found_at": "2026-12-29T10:46:15.506Z",
       "needs_review": false
     },
     {
