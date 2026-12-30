@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:46:15.506Z",
+  "updated_at": "2026-12-30T10:34:36.425Z",
   "hackathons": [
     {
       "id": "devfolio-coderave-2",
@@ -107,6 +107,24 @@
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "devfolio-educathon",
+      "name": "EDUC-A-THON '27",
+      "url": "https://educathon.tech",
+      "source": "devfolio",
+      "online": false,
+      "city": null,
+      "country": null,
+      "start_date": "2027-03-27T05:30:00+00:00",
+      "end_date": "2027-03-28T10:30:00+00:00",
+      "registration_deadline": "2027-03-14T18:29:00+00:00",
+      "themes": [
+        "No Restrictions"
+      ],
+      "prize": null,
+      "found_at": "2026-12-30T10:34:36.425Z",
       "needs_review": false
     },
     {
@@ -236,6 +254,24 @@
       "needs_review": false
     },
     {
+      "id": "devfolio-hacknwin-4",
+      "name": "Hack-n-Win 4.0",
+      "url": "https://hacknwin-4.devfolio.co",
+      "source": "devfolio",
+      "online": false,
+      "city": null,
+      "country": null,
+      "start_date": "2027-03-26T18:30:00+00:00",
+      "end_date": "2027-03-28T16:15:00+00:00",
+      "registration_deadline": "2027-03-19T18:30:00+00:00",
+      "themes": [
+        "No Restrictions"
+      ],
+      "prize": null,
+      "found_at": "2026-12-30T10:34:36.425Z",
+      "needs_review": false
+    },
+    {
       "id": "devfolio-hacksprint-3",
       "name": "Hacksprint 3.0",
       "url": "https://www.hacksprint.tech/apply.html",
@@ -272,6 +308,24 @@
       "needs_review": false
     },
     {
+      "id": "devfolio-hacktu-8",
+      "name": "HackTU 8.0",
+      "url": "https://hacktu.ccstiet.com",
+      "source": "devfolio",
+      "online": false,
+      "city": null,
+      "country": null,
+      "start_date": "2027-02-06T03:30:00+00:00",
+      "end_date": "2027-02-07T04:30:00+00:00",
+      "registration_deadline": "2027-01-18T18:29:00+00:00",
+      "themes": [
+        "No Restrictions"
+      ],
+      "prize": null,
+      "found_at": "2026-12-30T10:34:36.425Z",
+      "needs_review": false
+    },
+    {
       "id": "devfolio-haxfinity",
       "name": "haxfinity",
       "url": "https://haxfinity.devfolio.co",
@@ -301,7 +355,7 @@
       "country": null,
       "start_date": "2027-01-01T02:15:00+00:00",
       "end_date": "2027-01-02T00:15:00+00:00",
-      "registration_deadline": "2026-12-30T06:15:00+00:00",
+      "registration_deadline": "2026-12-31T06:15:00+00:00",
       "themes": [
         "No Restrictions"
       ],
@@ -353,12 +407,11 @@
       "online": false,
       "city": null,
       "country": null,
-      "start_date": "2027-02-13T02:30:00+00:00",
-      "end_date": "2027-02-14T00:30:00+00:00",
+      "start_date": "2027-02-20T02:30:00+00:00",
+      "end_date": "2027-02-21T00:30:00+00:00",
       "registration_deadline": "2027-01-15T18:29:00+00:00",
       "themes": [
-        "Blockchain",
-        "AI"
+        "No Restrictions"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -464,7 +517,7 @@
       "city": null,
       "country": null,
       "start_date": "2026-12-24T18:30:00+00:00",
-      "end_date": "2027-01-03T18:29:00+00:00",
+      "end_date": "2027-01-15T18:29:00+00:00",
       "registration_deadline": "2027-01-03T18:29:00+00:00",
       "themes": [
         "No Restrictions"
@@ -1130,9 +1183,9 @@
       "online": false,
       "city": "Hybrid: Detroit + Online (pending)",
       "country": null,
-      "start_date": "2027-01-18T00:00:00+03:00",
-      "end_date": "2027-01-24T23:59:00+03:00",
-      "registration_deadline": "2027-01-24T23:59:00+03:00",
+      "start_date": "2027-02-19T00:00:00+03:00",
+      "end_date": "2027-02-21T23:59:00+03:00",
+      "registration_deadline": "2027-02-21T23:59:00+03:00",
       "themes": [
         "IoT",
         "AI",
@@ -1943,8 +1996,8 @@
       "city": null,
       "country": null,
       "start_date": "2026-12-02T00:00:00+03:00",
-      "end_date": "2026-12-29T23:59:00+03:00",
-      "registration_deadline": "2026-12-29T23:59:00+03:00",
+      "end_date": "2026-12-30T23:59:00+03:00",
+      "registration_deadline": "2026-12-30T23:59:00+03:00",
       "themes": [
         "Enterprise",
         "Low/No Code",
@@ -2763,7 +2816,7 @@
         "AI",
         "Social Good"
       ],
-      "prize": null,
+      "prize": "$73,026",
       "found_at": "2026-12-26T12:43:39.530Z",
       "needs_review": false
     },
@@ -3201,7 +3254,7 @@
         "AI",
         "Social Good"
       ],
-      "prize": "$67,391",
+      "prize": "$68,651",
       "found_at": "2026-12-26T12:43:39.530Z",
       "needs_review": false
     },
@@ -3403,6 +3456,46 @@
       ],
       "prize": null,
       "found_at": "2026-12-29T10:46:15.506Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32495",
+      "name": "BeyondTomorrow Summit",
+      "url": "https://beyondtomorrow-summit.devpost.com/",
+      "source": "devpost",
+      "online": true,
+      "city": null,
+      "country": null,
+      "start_date": "2026-12-29T00:00:00+03:00",
+      "end_date": "2027-01-03T23:59:00+03:00",
+      "registration_deadline": "2027-01-03T23:59:00+03:00",
+      "themes": [
+        "Enterprise",
+        "Fintech",
+        "Health"
+      ],
+      "prize": "$1,750",
+      "found_at": "2026-12-30T10:34:36.425Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32499",
+      "name": "QuantHacks",
+      "url": "https://quanthacks.devpost.com/",
+      "source": "devpost",
+      "online": true,
+      "city": null,
+      "country": null,
+      "start_date": "2027-01-10T00:00:00+03:00",
+      "end_date": "2027-02-10T23:59:00+03:00",
+      "registration_deadline": "2027-02-10T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "Fintech",
+        "AI"
+      ],
+      "prize": "$5,040",
+      "found_at": "2026-12-30T10:34:36.425Z",
       "needs_review": false
     },
     {
