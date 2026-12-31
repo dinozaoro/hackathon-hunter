@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-30T10:34:36.425Z",
-  "duration_seconds": 3,
+  "last_run": "2026-12-31T10:37:26.670Z",
+  "duration_seconds": 2,
   "sources": {
     "mlh": {
       "ok": true,
@@ -14,7 +14,7 @@
     },
     "devpost": {
       "ok": true,
-      "count": 135,
+      "count": 142,
       "error": null
     },
     "presse": {

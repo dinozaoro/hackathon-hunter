@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:34:36.425Z",
+  "updated_at": "2026-12-31T10:37:26.670Z",
   "hackathons": [
     {
       "id": "devfolio-coderave-2",
@@ -254,6 +254,24 @@
       "needs_review": false
     },
     {
+      "id": "devfolio-hackjnu5",
+      "name": "HackJNU5.0",
+      "url": "https://hackjnu5.devfolio.co",
+      "source": "devfolio",
+      "online": false,
+      "city": null,
+      "country": null,
+      "start_date": "2027-01-29T03:30:00+00:00",
+      "end_date": "2027-01-30T10:00:00+00:00",
+      "registration_deadline": "2027-01-19T18:25:00+00:00",
+      "themes": [
+        "No Restrictions"
+      ],
+      "prize": null,
+      "found_at": "2026-12-31T10:37:26.670Z",
+      "needs_review": false
+    },
+    {
       "id": "devfolio-hacknwin-4",
       "name": "Hack-n-Win 4.0",
       "url": "https://hacknwin-4.devfolio.co",
@@ -354,8 +372,8 @@
       "city": null,
       "country": null,
       "start_date": "2027-01-01T02:15:00+00:00",
-      "end_date": "2027-01-02T00:15:00+00:00",
-      "registration_deadline": "2026-12-31T06:15:00+00:00",
+      "end_date": "2027-01-02T02:15:00+00:00",
+      "registration_deadline": "2026-12-31T17:15:00+00:00",
       "themes": [
         "No Restrictions"
       ],
@@ -536,7 +554,7 @@
       "country": null,
       "start_date": "2027-01-09T18:30:00+00:00",
       "end_date": "2027-01-19T18:30:00+00:00",
-      "registration_deadline": "2026-12-30T18:30:00+00:00",
+      "registration_deadline": "2027-01-10T18:29:00+00:00",
       "themes": [
         "No Restrictions"
       ],
@@ -771,8 +789,8 @@
       "city": null,
       "country": null,
       "start_date": "2026-12-20T00:00:00+03:00",
-      "end_date": "2026-12-30T23:59:00+03:00",
-      "registration_deadline": "2026-12-30T23:59:00+03:00",
+      "end_date": "2027-01-03T23:59:00+03:00",
+      "registration_deadline": "2027-01-03T23:59:00+03:00",
       "themes": [
         "Education",
         "Gaming",
@@ -1768,7 +1786,7 @@
         "Health",
         "AI"
       ],
-      "prize": null,
+      "prize": "$680",
       "found_at": "2026-12-26T12:43:39.530Z",
       "needs_review": false
     },
@@ -1996,8 +2014,8 @@
       "city": null,
       "country": null,
       "start_date": "2026-12-02T00:00:00+03:00",
-      "end_date": "2026-12-30T23:59:00+03:00",
-      "registration_deadline": "2026-12-30T23:59:00+03:00",
+      "end_date": "2026-12-31T23:59:00+03:00",
+      "registration_deadline": "2026-12-31T23:59:00+03:00",
       "themes": [
         "Enterprise",
         "Low/No Code",
@@ -2301,8 +2319,28 @@
         "Open Ended",
         "Web"
       ],
-      "prize": "$15,000",
+      "prize": "$14,375",
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32237",
+      "name": "New years goal hackothon",
+      "url": "https://thanksgiving-code.devpost.com/",
+      "source": "devpost",
+      "online": true,
+      "city": null,
+      "country": null,
+      "start_date": "2027-01-01T00:00:00+03:00",
+      "end_date": "2027-01-07T23:59:00+03:00",
+      "registration_deadline": "2027-01-07T23:59:00+03:00",
+      "themes": [
+        "Education",
+        "Productivity",
+        "Social Good"
+      ],
+      "prize": null,
+      "found_at": "2026-12-31T10:37:26.670Z",
       "needs_review": false
     },
     {
@@ -3174,7 +3212,7 @@
         "Education",
         "Open Ended"
       ],
-      "prize": "$1",
+      "prize": "$18,950",
       "found_at": "2026-12-26T12:43:39.530Z",
       "needs_review": false
     },
@@ -3339,6 +3377,26 @@
       "needs_review": false
     },
     {
+      "id": "devpost-32471",
+      "name": "Ryze Hacks 2027",
+      "url": "https://ryzehacks-27.devpost.com/",
+      "source": "devpost",
+      "online": true,
+      "city": null,
+      "country": null,
+      "start_date": "2027-06-30T00:00:00+03:00",
+      "end_date": "2027-07-21T23:59:00+03:00",
+      "registration_deadline": "2027-07-21T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "Education",
+        "Productivity"
+      ],
+      "prize": null,
+      "found_at": "2026-12-31T10:37:26.670Z",
+      "needs_review": false
+    },
+    {
       "id": "devpost-32475",
       "name": "RUMAD Appathon - SideQuest 2027",
       "url": "https://rumad-appathon-sidequest-2027.devpost.com/",
@@ -3446,7 +3504,7 @@
       "online": false,
       "city": "Hybrid: Las Vegas + Online (TBC)",
       "country": null,
-      "start_date": "2027-01-03T00:00:00+03:00",
+      "start_date": "2027-01-06T00:00:00+03:00",
       "end_date": "2027-01-10T23:59:00+03:00",
       "registration_deadline": "2027-01-10T23:59:00+03:00",
       "themes": [
@@ -3496,6 +3554,104 @@
       ],
       "prize": "$5,040",
       "found_at": "2026-12-30T10:34:36.425Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32506",
+      "name": "Marina Winter STEM Challenge 2027",
+      "url": "https://marina-stem-winter-2027.devpost.com/",
+      "source": "devpost",
+      "online": true,
+      "city": null,
+      "country": null,
+      "start_date": "2027-01-01T00:00:00+03:00",
+      "end_date": "2027-03-20T23:59:00+03:00",
+      "registration_deadline": "2027-03-20T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "Design",
+        "Open Ended"
+      ],
+      "prize": "$25",
+      "found_at": "2026-12-31T10:37:26.670Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32507",
+      "name": "TreeHacks 2027",
+      "url": "https://treehacks-2027.devpost.com/",
+      "source": "devpost",
+      "online": false,
+      "city": "duvhc",
+      "country": null,
+      "start_date": "2027-02-12T00:00:00+03:00",
+      "end_date": "2027-02-13T23:59:00+03:00",
+      "registration_deadline": "2027-02-13T23:59:00+03:00",
+      "themes": [
+        "Databases",
+        "Design"
+      ],
+      "prize": null,
+      "found_at": "2026-12-31T10:37:26.670Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32509",
+      "name": "HTCJ Fashion Tech Hackathon",
+      "url": "https://htcj-fashion-tech-hackathon.devpost.com/",
+      "source": "devpost",
+      "online": false,
+      "city": "Los Angeles — venue TBA",
+      "country": null,
+      "start_date": "2027-03-20T00:00:00+03:00",
+      "end_date": "2027-03-20T23:59:00+03:00",
+      "registration_deadline": "2027-03-20T23:59:00+03:00",
+      "themes": [
+        "Design",
+        "E-commerce/Retail",
+        "Open Ended"
+      ],
+      "prize": null,
+      "found_at": "2026-12-31T10:37:26.670Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32513",
+      "name": "QDSHacks 2027",
+      "url": "https://qdshacks-2027.devpost.com/",
+      "source": "devpost",
+      "online": false,
+      "city": "BCIT SE2",
+      "country": null,
+      "start_date": "2027-03-13T00:00:00+03:00",
+      "end_date": "2027-03-14T23:59:00+03:00",
+      "registration_deadline": "2027-03-14T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "DevOps"
+      ],
+      "prize": null,
+      "found_at": "2026-12-31T10:37:26.670Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32514",
+      "name": "Mission AIRA A27",
+      "url": "https://mission-aira-a27.devpost.com/",
+      "source": "devpost",
+      "online": false,
+      "city": "ADITYA DEGREE COLLEGE KAKINADA",
+      "country": null,
+      "start_date": "2027-02-25T00:00:00+03:00",
+      "end_date": "2027-02-27T23:59:00+03:00",
+      "registration_deadline": "2027-02-27T23:59:00+03:00",
+      "themes": [
+        "IoT",
+        "Gaming",
+        "AI"
+      ],
+      "prize": "₹ 1,200,000",
+      "found_at": "2026-12-31T10:37:26.670Z",
       "needs_review": false
     },
     {
@@ -3722,7 +3878,7 @@
       "country": "Inde",
       "start_date": "2027-01-29T14:00:00Z",
       "end_date": "2027-01-30T23:59:59Z",
-      "registration_deadline": "2026-12-30T18:29:00+00:00",
+      "registration_deadline": "2027-01-02T18:29:00+00:00",
       "themes": [
         "Hardware",
         "AI",
