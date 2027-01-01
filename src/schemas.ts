@@ -40,3 +40,5 @@ export type Hackathon = z.infer<typeof hackathonSchema>;
 export type StatusFile = z.infer<typeof statusFileSchema>;
 /** Hackathon tel que lu dans une source, avant de connaître sa date de découverte. */
 export type Found = Omit<Hackathon, "found_at">;
+/** Fiche illisible dans une source : signalée, sans perdre les autres. */
+export type Invalid = { id: string; error: unknown };

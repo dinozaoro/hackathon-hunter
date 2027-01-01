@@ -1,7 +1,8 @@
 // Une source = récupérer (fetch) + lire (parse*). Les parseurs sont purs, donc testables.
 // Chacun lève une erreur si la structure attendue a disparu, au lieu de renvoyer 0 résultat.
+// Une fiche illisible devient un Invalid : elle ne fait pas perdre le reste de la source.
 import { z } from "zod";
-import type { Found } from "./schemas.ts";
+import type { Found, Invalid } from "./schemas.ts";
 
 const DAY = 24 * 60 * 60 * 1000;
 /** Au-delà, un article de presse n'annonce plus rien d'utile. */
@@ -20,22 +21,33 @@ function embeddedJson(html: string, marker: string): unknown {
   return JSON.parse(match[1]!);
 }
 
+/** Lit chaque fiche séparément. `toFound` renvoie null pour une fiche à ignorer sans la signaler. */
+function readEach<T>(raw: unknown[], schema: z.ZodType<T>, toFound: (item: T) => Found | null): (Found | Invalid)[] {
+  return raw.flatMap((item, i) => {
+    try {
+      return toFound(schema.parse(item)) ?? [];
+    } catch (error) {
+      const { slug, id } = (item ?? {}) as { slug?: unknown; id?: unknown };
+      return { id: String(slug ?? id ?? `fiche n° ${i + 1}`), error };
+    }
+  });
+}
+
 // --- Devpost ---
 
+const devpostEvent = z.object({
+  id: z.number(),
+  title: z.string(),
+  url: z.string(),
+  displayed_location: z.object({ location: z.string() }),
+  submission_period_dates: z.string(),
+  themes: z.array(z.object({ name: z.string() })),
+  prize_amount: z.string(),
+  invite_only: z.boolean(),
+});
 const devpostSchema = z.object({
   meta: z.object({ total_count: z.number(), per_page: z.number().positive() }),
-  hackathons: z.array(
-    z.object({
-      id: z.number(),
-      title: z.string(),
-      url: z.string(),
-      displayed_location: z.object({ location: z.string() }),
-      submission_period_dates: z.string(),
-      themes: z.array(z.object({ name: z.string() })),
-      prize_amount: z.string(),
-      invite_only: z.boolean(),
-    }),
-  ),
+  hackathons: z.array(z.unknown()),
 });
 
 /**
@@ -55,38 +67,37 @@ export function parseDevpostDates(text: string): { start: string; end: string } 
   return { start: `${day(from)}T00:00:00+03:00`, end: `${day(to)}T23:59:00+03:00` };
 }
 
-export function parseDevpost(raw: unknown): { items: Found[]; pages: number } {
+export function parseDevpost(raw: unknown): { items: (Found | Invalid)[]; pages: number } {
   const { meta, hackathons } = devpostSchema.parse(raw);
-  const items = hackathons
-    .filter((h) => !h.invite_only)
-    .map((h): Found => {
-      const { start, end } = parseDevpostDates(h.submission_period_dates);
-      const place = h.displayed_location.location.trim();
-      const online = /^(global )?online\b/i.test(place);
-      const madagascar = /madagascar|antananarivo/i.test(place);
-      const prize = h.prize_amount.replace(/<[^>]*>/g, "").trim();
-      return {
-        id: `devpost-${h.id}`,
-        name: h.title.trim(),
-        url: h.url,
-        source: "devpost",
-        online,
-        // Lieu en texte libre (ville, campus…) : affiché tel quel.
-        city: online || /^tbd$/i.test(place) ? null : place.replace(/,?\s*madagascar$/i, "") || null,
-        country: madagascar ? "Madagascar" : null,
-        start_date: start,
-        end_date: end,
-        // Sur Devpost, on peut s'inscrire jusqu'à la fin des soumissions.
-        registration_deadline: end,
-        themes: h.themes.map((t) => t.name),
-        prize: /[1-9]/.test(prize) ? prize : null,
-        needs_review: false,
-      };
-    });
+  const items = readEach(hackathons, devpostEvent, (h) => {
+    if (h.invite_only) return null;
+    const { start, end } = parseDevpostDates(h.submission_period_dates);
+    const place = h.displayed_location.location.trim();
+    const online = /^(global )?online\b/i.test(place);
+    const madagascar = /madagascar|antananarivo/i.test(place);
+    const prize = h.prize_amount.replace(/<[^>]*>/g, "").trim();
+    return {
+      id: `devpost-${h.id}`,
+      name: h.title.trim(),
+      url: h.url,
+      source: "devpost",
+      online,
+      // Lieu en texte libre (ville, campus…) : affiché tel quel.
+      city: online || /^tbd$/i.test(place) ? null : place.replace(/,?\s*madagascar$/i, "") || null,
+      country: madagascar ? "Madagascar" : null,
+      start_date: start,
+      end_date: end,
+      // Sur Devpost, on peut s'inscrire jusqu'à la fin des soumissions.
+      registration_deadline: end,
+      themes: h.themes.map((t) => t.name),
+      prize: /[1-9]/.test(prize) ? prize : null,
+      needs_review: false,
+    };
+  });
   return { items, pages: Math.ceil(meta.total_count / meta.per_page) };
 }
 
-async function devpost(): Promise<Found[]> {
+async function devpost(): Promise<(Found | Invalid)[]> {
   const page = async (n: number) =>
     parseDevpost(
       JSON.parse(await get(`https://devpost.com/api/hackathons?status[]=upcoming&status[]=open&page=${n}`)),
@@ -103,28 +114,24 @@ async function devpost(): Promise<Found[]> {
 
 // --- MLH ---
 
-const mlhSchema = z.object({
-  props: z.object({
-    upcomingEvents: z.array(
-      z.object({
-        slug: z.string(),
-        name: z.string(),
-        startsAt: z.string(),
-        endsAt: z.string(),
-        url: z.string(),
-        websiteUrl: z.string().nullish(),
-        formatType: z.string(),
-        venueAddress: z.object({ city: z.string().nullish(), country: z.string().nullish() }).nullish(),
-        customFields: z.object({ hackathon_focus: z.array(z.string()).nullish() }).nullish(),
-      }),
-    ),
-  }),
+const mlhEvent = z.object({
+  slug: z.string(),
+  name: z.string(),
+  startsAt: z.string(),
+  endsAt: z.string(),
+  url: z.string(),
+  websiteUrl: z.string().nullish(),
+  formatType: z.string(),
+  venueAddress: z.object({ city: z.string().nullish(), country: z.string().nullish() }).nullish(),
+  customFields: z.object({ hackathon_focus: z.array(z.string()).nullish() }).nullish(),
 });
+const mlhSchema = z.object({ props: z.object({ upcomingEvents: z.array(z.unknown()) }) });
 
 const countryName = new Intl.DisplayNames("fr", { type: "region" });
 
-export function parseMlh(html: string): Found[] {
-  return mlhSchema.parse(embeddedJson(html, 'data-page="app"')).props.upcomingEvents.map((e): Found => {
+export function parseMlh(html: string): (Found | Invalid)[] {
+  const { upcomingEvents } = mlhSchema.parse(embeddedJson(html, 'data-page="app"')).props;
+  return readEach(upcomingEvents, mlhEvent, (e) => {
     const online = !e.formatType.includes("physical");
     const country = e.venueAddress?.country;
     return {
@@ -145,7 +152,7 @@ export function parseMlh(html: string): Found[] {
   });
 }
 
-async function mlh(): Promise<Found[]> {
+async function mlh(): Promise<(Found | Invalid)[]> {
   // La saison N va de juillet N-1 à juin N.
   const now = new Date();
   const season = now.getUTCFullYear() + (now.getUTCMonth() >= 6 ? 1 : 0);
@@ -171,8 +178,8 @@ const devfolioSchema = z.object({
           z.object({
             state: z.object({
               data: z.object({
-                open_hackathons: z.array(devfolioEvent),
-                upcoming_hackathons: z.array(devfolioEvent),
+                open_hackathons: z.array(z.unknown()),
+                upcoming_hackathons: z.array(z.unknown()),
               }),
             }),
           }),
@@ -182,27 +189,25 @@ const devfolioSchema = z.object({
   }),
 });
 
-export function parseDevfolio(html: string): Found[] {
+export function parseDevfolio(html: string): (Found | Invalid)[] {
   const { data } = devfolioSchema.parse(embeddedJson(html, 'id="__NEXT_DATA__"')).props.pageProps.dehydratedState
     .queries[0].state;
-  return [...data.open_hackathons, ...data.upcoming_hackathons].map(
-    (h): Found => ({
-      id: `devfolio-${h.slug}`,
-      name: h.name.trim(),
-      url: /^https?:\/\//.test(h.settings.site ?? "") ? h.settings.site! : `https://${h.slug}.devfolio.co`,
-      source: "devfolio",
-      online: h.is_online,
-      // La liste Devfolio ne donne pas le lieu.
-      city: null,
-      country: null,
-      start_date: h.starts_at,
-      end_date: h.ends_at,
-      registration_deadline: h.settings.reg_ends_at,
-      themes: h.themes.map((t) => t.theme.name),
-      prize: null,
-      needs_review: false,
-    }),
-  );
+  return readEach([...data.open_hackathons, ...data.upcoming_hackathons], devfolioEvent, (h) => ({
+    id: `devfolio-${h.slug}`,
+    name: h.name.trim(),
+    url: /^https?:\/\//.test(h.settings.site ?? "") ? h.settings.site! : `https://${h.slug}.devfolio.co`,
+    source: "devfolio",
+    online: h.is_online,
+    // La liste Devfolio ne donne pas le lieu.
+    city: null,
+    country: null,
+    start_date: h.starts_at,
+    end_date: h.ends_at,
+    registration_deadline: h.settings.reg_ends_at,
+    themes: h.themes.map((t) => t.theme.name),
+    prize: null,
+    needs_review: false,
+  }));
 }
 
 const devfolio = async () => parseDevfolio(await get("https://devfolio.co/hackathons"));
@@ -247,4 +252,4 @@ export function parsePress(xml: string, now: Date): Found[] {
 const presse = async () => parsePress(await get("https://newsmada.com/?s=hackathon&feed=rss2"), new Date());
 
 /** Par priorité : en cas de doublon, la première source l'emporte. */
-export const SOURCES: Record<string, () => Promise<Found[]>> = { mlh, devfolio, devpost, presse };
+export const SOURCES: Record<string, () => Promise<(Found | Invalid)[]>> = { mlh, devfolio, devpost, presse };

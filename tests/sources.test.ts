@@ -4,6 +4,7 @@ import { test } from "node:test";
 import { parseDevfolio, parseDevpost, parseDevpostDates, parseMlh, parsePress } from "../src/sources.ts";
 
 const fixture = (name: string) => readFileSync(new URL(`fixtures/${name}`, import.meta.url), "utf8");
+const valid = (entries: ReturnType<typeof parseMlh>) => entries.flatMap((h) => ("error" in h ? [] : h));
 
 test("Devpost : les trois formats de période", () => {
   assert.deepEqual(parseDevpostDates("Dec 20 - 27, 2026"), {
@@ -17,7 +18,8 @@ test("Devpost : les trois formats de période", () => {
 });
 
 test("Devpost : fiche complète et nombre de pages", () => {
-  const { items, pages } = parseDevpost(JSON.parse(fixture("devpost.json")));
+  const { items: entries, pages } = parseDevpost(JSON.parse(fixture("devpost.json")));
+  const items = valid(entries);
   assert.equal(pages, 17);
   assert.equal(items[0]?.id, "devpost-32026");
   assert.equal(items[0]?.online, true);
@@ -30,13 +32,13 @@ test("Devpost : lieu à Madagascar, prix nul et événement sur invitation", () 
   raw.hackathons[0].displayed_location.location = "Antananarivo, Madagascar";
   raw.hackathons[0].prize_amount = "$<span data-currency-value>0</span>";
   raw.hackathons[1].invite_only = true;
-  const { items } = parseDevpost(raw);
+  const items = valid(parseDevpost(raw).items);
   assert.equal(items.length, 1);
   assert.deepEqual([items[0]?.city, items[0]?.country, items[0]?.prize], ["Antananarivo", "Madagascar", null]);
 });
 
 test("MLH : lieu, pays en français et site officiel", () => {
-  const event = parseMlh(fixture("mlh.html")).find((h) => h.id === "mlh-brebeufhx-10-0");
+  const event = valid(parseMlh(fixture("mlh.html"))).find((h) => h.id === "mlh-brebeufhx-10-0");
   assert.equal(event?.city, "Montreal");
   assert.equal(event?.country, "Canada");
   assert.equal(event?.url, "https://brebeufhackathon.com/");
@@ -44,7 +46,7 @@ test("MLH : lieu, pays en français et site officiel", () => {
 });
 
 test("Devfolio : ouverts et à venir, avec la date limite", () => {
-  const items = parseDevfolio(fixture("devfolio.html"));
+  const items = valid(parseDevfolio(fixture("devfolio.html")));
   assert.equal(items.length, 3);
   assert.equal(items.find((h) => h.id === "devfolio-hack-mas")?.online, true);
   assert.ok(items.every((h) => h.registration_deadline));
