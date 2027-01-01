@@ -15,7 +15,7 @@ Cherche chaque jour des hackathons et les enregistre dans `data/`. Le tableau de
 - `data/hackathons.json` : les hackathons, sans doublons, gardés 30 jours après leur fin.
 - `data/status.json` : résultat de la dernière exécution, source par source.
 
-Une source en panne n'arrête pas les autres : ses anciens résultats sont conservés et l'erreur est notée dans `status.json`.
+Une source en panne n'arrête pas les autres : ses anciens résultats sont conservés et l'erreur est notée dans `status.json`. De même, une fiche illisible est ignorée et signalée, sans perdre le reste de sa source.
 
 ## Utilisation
 
