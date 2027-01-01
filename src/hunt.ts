@@ -1,7 +1,7 @@
 // Interroge toutes les sources. Une source en panne n'empêche pas les autres.
 import { z } from "zod";
 import { merge } from "./merge.ts";
-import { hackathonSchema, type Found, type Hackathon, type StatusFile } from "./schemas.ts";
+import { hackathonSchema, type Found, type Hackathon, type Invalid, type StatusFile } from "./schemas.ts";
 
 const foundSchema = hackathonSchema.omit({ found_at: true });
 
@@ -25,7 +25,7 @@ function message(error: unknown): string {
 }
 
 export async function hunt(
-  sources: Record<string, () => Promise<Found[]>>,
+  sources: Record<string, () => Promise<(Found | Invalid)[]>>,
   previous: Hackathon[],
   now: Date,
 ): Promise<{ hackathons: Hackathon[]; sources: StatusFile["sources"]; errors: string[] }> {
@@ -44,11 +44,21 @@ export async function hunt(
       continue;
     }
     // Une fiche invalide est écartée et signalée : elle rendrait tout le fichier illisible pour le site.
-    const valid = result.value.filter((h) => {
-      const check = foundSchema.safeParse(h);
-      if (!check.success) errors.push(`${name} : ${h.id} ignoré, ${message(check.error)}`);
-      return check.success;
-    });
+    const valid: Found[] = [];
+    const ignored: string[] = [];
+    for (const h of result.value) {
+      const error = "error" in h ? h.error : foundSchema.safeParse(h).error;
+      if ("error" in h || error) ignored.push(`${h.id} ignoré, ${message(error)}`);
+      else valid.push(h);
+    }
+    // Toutes les fiches illisibles : le format de la source a changé, c'est une panne.
+    if (valid.length === 0 && ignored.length > 0) {
+      const error = `aucune fiche lisible (${ignored[0]})`;
+      status[name] = { ok: false, count: 0, error };
+      errors.push(`${name} : ${error}`);
+      continue;
+    }
+    errors.push(...ignored.map((text) => `${name} : ${text}`));
     status[name] = { ok: true, count: valid.length, error: null };
     found.push(...valid.map((h) => ({ ...h, themes: unifyThemes(h.themes) })));
   }

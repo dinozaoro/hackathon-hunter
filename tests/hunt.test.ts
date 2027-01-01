@@ -1,7 +1,9 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { hunt } from "../src/hunt.ts";
-import type { Found } from "../src/schemas.ts";
+import type { Found, Invalid } from "../src/schemas.ts";
+import { parseDevfolio, parseDevpost, parseMlh } from "../src/sources.ts";
 
 const NOW = new Date("2026-12-26T03:00:00Z");
 const TOMORROW = new Date("2026-12-27T03:00:00Z");
@@ -22,7 +24,7 @@ const event = (over: Partial<Found> = {}): Found => ({
   needs_review: false,
   ...over,
 });
-const source = (...items: Found[]) => async () => items;
+const source = (...items: (Found | Invalid)[]) => async () => items;
 const down = async (): Promise<Found[]> => {
   throw new Error("réponse HTTP 503");
 };
@@ -75,6 +77,15 @@ test("une fiche invalide est écartée sans perdre les autres", async () => {
   assert.match(result.errors[0]!, /mlh-bad ignoré/);
 });
 
+test("une source dont toutes les fiches sont illisibles est en panne", async () => {
+  const first = await hunt({ mlh: source(event()) }, [], NOW);
+  const bad = { id: "a", error: new Error("période illisible") };
+  const second = await hunt({ mlh: source(bad, { ...bad, id: "b" }) }, first.hackathons, TOMORROW);
+  assert.equal(second.sources.mlh?.ok, false);
+  assert.deepEqual(second.errors, ["mlh : aucune fiche lisible (a ignoré, période illisible)"]);
+  assert.deepEqual(second.hackathons, first.hackathons);
+});
+
 test("les hackathons finis depuis plus de 30 jours et les vieux articles expirent", async () => {
   const press = event({ id: "presse-1", start_date: null, end_date: null, name: "Article" });
   const first = await hunt({ mlh: source(event(), press) }, [], NOW);
@@ -89,4 +100,25 @@ test("les variantes d'un même thème sont regroupées", async () => {
   const h = event({ themes: ["Machine Learning/AI", "AI", "FinTech", "Web"] });
   const { hackathons } = await hunt({ mlh: source(h) }, [], NOW);
   assert.deepEqual(hackathons[0]?.themes, ["AI", "Fintech", "Web"]);
+});
+
+test("une fiche illisible ne fait pas perdre le reste de la source", async () => {
+  const fixture = (name: string) => readFileSync(new URL(`fixtures/${name}`, import.meta.url), "utf8");
+  const raw = JSON.parse(fixture("devpost.json"));
+  raw.hackathons[1].submission_period_dates = "Dates TBD";
+  const devpost = parseDevpost(raw).items;
+  const mlh = parseMlh(fixture("mlh.html").replace(/"startsAt":\s*"[^"]*"/, '"startsAt":null'));
+  const devfolio = parseDevfolio(fixture("devfolio.html").replace(/"starts_at":\s*"[^"]*"/, '"starts_at":null'));
+  const { sources, errors } = await hunt(
+    { devpost: async () => devpost, mlh: async () => mlh, devfolio: async () => devfolio },
+    [],
+    NOW,
+  );
+  assert.deepEqual(
+    Object.values(sources).map((s) => [s.ok, s.count]),
+    [devpost, mlh, devfolio].map((entries) => [true, entries.length - 1]),
+  );
+  assert.equal(errors.length, 3);
+  assert.match(errors[0]!, /^devpost : \d+ ignoré, période illisible : Dates TBD$/);
+  assert.match(errors[1]!, /^mlh : .+ ignoré, format inattendu \(startsAt/);
 });
