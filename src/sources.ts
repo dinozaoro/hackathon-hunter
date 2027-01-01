@@ -149,7 +149,16 @@ async function mlh(): Promise<Found[]> {
   // La saison N va de juillet N-1 à juin N.
   const now = new Date();
   const season = now.getUTCFullYear() + (now.getUTCMonth() >= 6 ? 1 : 0);
-  return parseMlh(await get(`https://www.mlh.com/seasons/${season}/events`));
+  const items: ReturnType<typeof parseMlh> = [];
+  const seen = new Set<string>();
+  // On s'arrête à la première page sans nouveauté : vide, ou répétée si MLH ignore un jour ce paramètre.
+  for (let n = 1; ; n++) {
+    const page = parseMlh(await get(`https://www.mlh.com/seasons/${season}/events?upcoming_page=${n}`));
+    const fresh = page.filter((h) => !seen.has(h.id));
+    if (fresh.length === 0) return items;
+    for (const h of fresh) seen.add(h.id);
+    items.push(...fresh);
+  }
 }
 
 // --- Devfolio ---
