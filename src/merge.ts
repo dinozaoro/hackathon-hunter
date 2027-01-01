@@ -43,8 +43,8 @@ function isExpired(h: Hackathon, now: Date): boolean {
 
 /**
  * Un hackathon déjà connu garde son id et sa date de découverte.
- * shortcut: un hackathon disparu de sa source reste affiché jusqu'à expiration, car les listes MLH
- * et Devfolio sont tronquées ; à revoir si des événements annulés s'accumulent.
+ * shortcut: un hackathon disparu de sa source reste affiché jusqu'à expiration, car la liste
+ * Devfolio est tronquée ; à revoir si des événements annulés s'accumulent.
  */
 export function merge(previous: Hackathon[], found: Found[], now: Date): Hackathon[] {
   const kept = new Map(previous.map((h) => [h.id, h]));

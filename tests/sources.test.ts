@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { parseDevfolio, parseDevpost, parseDevpostDates, parseMlh, parsePress } from "../src/sources.ts";
+import { parseDevfolio, parseDevpost, parseDevpostDates, parseMlh, parsePress, SOURCES } from "../src/sources.ts";
 
 const fixture = (name: string) => readFileSync(new URL(`fixtures/${name}`, import.meta.url), "utf8");
 
@@ -41,6 +41,21 @@ test("MLH : lieu, pays en français et site officiel", () => {
   assert.equal(event?.country, "Canada");
   assert.equal(event?.url, "https://brebeufhackathon.com/");
   assert.equal(event?.online, false);
+});
+
+test("MLH : toutes les pages sont lues, sans boucler si la pagination est ignorée", async (t) => {
+  const html = fixture("mlh.html");
+  const pages = [html, html.replaceAll("brebeufhx-10-0", "page-2"), '<script data-page="app">{"props":{"upcomingEvents":[]}}</script>'];
+  const fetchPage = t.mock.method(globalThis, "fetch", async (url: string) =>
+    new Response(pages[Number(new URL(url).searchParams.get("upcoming_page")) - 1]),
+  );
+  const ids = (await SOURCES.mlh!()).map((h) => h.id);
+  assert.equal(fetchPage.mock.callCount(), 3);
+  assert.equal(new Set(ids).size, ids.length);
+  assert.ok(ids.includes("mlh-brebeufhx-10-0") && ids.includes("mlh-page-2"));
+
+  fetchPage.mock.mockImplementation(async () => new Response(html));
+  assert.equal((await SOURCES.mlh!()).length, parseMlh(html).length);
 });
 
 test("Devfolio : ouverts et à venir, avec la date limite", () => {
