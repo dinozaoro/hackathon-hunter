@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-31T10:37:26.670Z",
+  "updated_at": "2027-01-01T10:55:12.435Z",
   "hackathons": [
+    {
+      "id": "devfolio-astrathon",
+      "name": "Astrathon",
+      "url": "https://astrathon.in",
+      "source": "devfolio",
+      "online": false,
+      "city": null,
+      "country": null,
+      "start_date": "2027-01-30T06:30:00+00:00",
+      "end_date": "2027-01-31T06:30:00+00:00",
+      "registration_deadline": "2027-01-24T18:29:00+00:00",
+      "themes": [
+        "No Restrictions"
+      ],
+      "prize": null,
+      "found_at": "2027-01-01T10:55:12.435Z",
+      "needs_review": false
+    },
     {
       "id": "devfolio-coderave-2",
       "name": "CODERAVE 2.0",
@@ -35,6 +53,24 @@
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "devfolio-day-zero27",
+      "name": "DAY ZERO 2027",
+      "url": "https://day-zero.co.in/",
+      "source": "devfolio",
+      "online": false,
+      "city": null,
+      "country": null,
+      "start_date": "2027-03-06T05:30:00+00:00",
+      "end_date": "2027-03-07T05:30:00+00:00",
+      "registration_deadline": "2027-01-24T18:30:00+00:00",
+      "themes": [
+        "No Restrictions"
+      ],
+      "prize": null,
+      "found_at": "2027-01-01T10:55:12.435Z",
       "needs_review": false
     },
     {
@@ -254,6 +290,24 @@
       "needs_review": false
     },
     {
+      "id": "devfolio-hack2027",
+      "name": "HACK2027",
+      "url": "https://hack2027.in/",
+      "source": "devfolio",
+      "online": false,
+      "city": null,
+      "country": null,
+      "start_date": "2027-02-18T04:30:00+00:00",
+      "end_date": "2027-02-19T04:30:00+00:00",
+      "registration_deadline": "2027-01-19T18:30:00+00:00",
+      "themes": [
+        "No Restrictions"
+      ],
+      "prize": null,
+      "found_at": "2027-01-01T10:55:12.435Z",
+      "needs_review": false
+    },
+    {
       "id": "devfolio-hackjnu5",
       "name": "HackJNU5.0",
       "url": "https://hackjnu5.devfolio.co",
@@ -409,7 +463,7 @@
       "country": null,
       "start_date": "2027-01-30T05:30:00+00:00",
       "end_date": "2027-01-31T04:00:00+00:00",
-      "registration_deadline": "2027-01-05T18:29:00+00:00",
+      "registration_deadline": "2027-01-15T18:29:00+00:00",
       "themes": [
         "No Restrictions"
       ],
@@ -529,14 +583,14 @@
     {
       "id": "devfolio-uec-buildfest",
       "name": "UEC BuildFest Hackathon 2027",
-      "url": "https://uec-buildfest.devfolio.co",
+      "url": "https://uecbuildfest.vercel.app/#/",
       "source": "devfolio",
       "online": true,
       "city": null,
       "country": null,
       "start_date": "2026-12-24T18:30:00+00:00",
-      "end_date": "2027-01-15T18:29:00+00:00",
-      "registration_deadline": "2027-01-03T18:29:00+00:00",
+      "end_date": "2027-01-20T18:29:00+00:00",
+      "registration_deadline": "2027-01-15T18:29:00+00:00",
       "themes": [
         "No Restrictions"
       ],
@@ -2014,8 +2068,8 @@
       "city": null,
       "country": null,
       "start_date": "2026-12-02T00:00:00+03:00",
-      "end_date": "2026-12-31T23:59:00+03:00",
-      "registration_deadline": "2026-12-31T23:59:00+03:00",
+      "end_date": "2027-01-02T23:59:00+03:00",
+      "registration_deadline": "2027-01-02T23:59:00+03:00",
       "themes": [
         "Enterprise",
         "Low/No Code",
@@ -3445,8 +3499,8 @@
       "city": null,
       "country": null,
       "start_date": "2026-12-27T00:00:00+03:00",
-      "end_date": "2027-01-03T23:59:00+03:00",
-      "registration_deadline": "2027-01-03T23:59:00+03:00",
+      "end_date": "2027-01-20T23:59:00+03:00",
+      "registration_deadline": "2027-01-20T23:59:00+03:00",
       "themes": [
         "Blockchain",
         "Cybersecurity",
@@ -3517,6 +3571,26 @@
       "needs_review": false
     },
     {
+      "id": "devpost-32493",
+      "name": "Swift Hacks",
+      "url": "https://swifthacks.devpost.com/",
+      "source": "devpost",
+      "online": true,
+      "city": null,
+      "country": null,
+      "start_date": "2027-01-15T00:00:00+03:00",
+      "end_date": "2027-02-07T23:59:00+03:00",
+      "registration_deadline": "2027-02-07T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "Web",
+        "AI"
+      ],
+      "prize": null,
+      "found_at": "2027-01-01T10:55:12.435Z",
+      "needs_review": false
+    },
+    {
       "id": "devpost-32495",
       "name": "BeyondTomorrow Summit",
       "url": "https://beyondtomorrow-summit.devpost.com/",
@@ -3552,7 +3626,7 @@
         "Fintech",
         "AI"
       ],
-      "prize": "$5,040",
+      "prize": "$23,000",
       "found_at": "2026-12-30T10:34:36.425Z",
       "needs_review": false
     },
@@ -3650,7 +3724,7 @@
         "Gaming",
         "AI"
       ],
-      "prize": "₹ 1,200,000",
+      "prize": "₹ 300,000",
       "found_at": "2026-12-31T10:37:26.670Z",
       "needs_review": false
     },
@@ -4018,7 +4092,7 @@
       "country": "Inde",
       "start_date": "2027-01-15T13:00:00Z",
       "end_date": "2027-01-16T20:00:00Z",
-      "registration_deadline": "2026-12-31T18:29:00+00:00",
+      "registration_deadline": null,
       "themes": [
         "AI",
         "Beginner"
