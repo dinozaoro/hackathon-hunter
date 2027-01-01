@@ -7,7 +7,7 @@ Cherche chaque jour des hackathons et les enregistre dans `data/`. Le tableau de
 
 | Source | Lecture |
 | --- | --- |
-| `mlh` | JSON intégré à la page de la saison en cours |
+| `mlh` | JSON intégré aux pages de la saison en cours, toutes les pages |
 | `devfolio` | JSON intégré à la page des hackathons (ouverts et à venir) |
 | `devpost` | API JSON publique, toutes les pages |
 | `presse` | Flux RSS de Newsmada, toujours marqué « À vérifier » |
