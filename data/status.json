@@ -1,10 +1,10 @@
 {
-  "last_run": "2027-01-01T10:55:12.435Z",
+  "last_run": "2027-01-02T10:11:38.163Z",
   "duration_seconds": 2,
   "sources": {
     "mlh": {
       "ok": true,
-      "count": 24,
+      "count": 66,
       "error": null
     },
     "devfolio": {
@@ -14,16 +14,14 @@
     },
     "devpost": {
       "ok": true,
-      "count": 138,
+      "count": 142,
       "error": null
     },
     "presse": {
-      "ok": false,
-      "count": 0,
-      "error": "réponse HTTP 429"
+      "ok": true,
+      "count": 2,
+      "error": null
     }
   },
-  "errors": [
-    "presse : réponse HTTP 429"
-  ]
+  "errors": []
 }

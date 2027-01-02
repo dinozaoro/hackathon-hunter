@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:55:12.435Z",
+  "updated_at": "2027-01-02T10:11:38.163Z",
   "hackathons": [
     {
       "id": "devfolio-astrathon",
@@ -29,7 +29,7 @@
       "country": null,
       "start_date": "2027-02-13T11:30:00+00:00",
       "end_date": "2027-02-14T11:30:00+00:00",
-      "registration_deadline": "2027-01-15T18:29:00+00:00",
+      "registration_deadline": "2027-01-02T18:30:00+00:00",
       "themes": [
         "No Restrictions"
       ],
@@ -382,16 +382,20 @@
     {
       "id": "devfolio-hacktu-8",
       "name": "HackTU 8.0",
-      "url": "https://hacktu.ccstiet.com",
-      "source": "devfolio",
+      "url": "https://hacktu.ccstiet.com/",
+      "source": "mlh",
       "online": false,
-      "city": null,
-      "country": null,
-      "start_date": "2027-02-06T03:30:00+00:00",
-      "end_date": "2027-02-07T04:30:00+00:00",
+      "city": "Patiala",
+      "country": "Inde",
+      "start_date": "2027-02-06T14:00:00Z",
+      "end_date": "2027-02-07T21:00:00Z",
       "registration_deadline": "2027-01-18T18:29:00+00:00",
       "themes": [
-        "No Restrictions"
+        "Software",
+        "Hardware",
+        "AI",
+        "Game Jam",
+        "Cybersecurity"
       ],
       "prize": null,
       "found_at": "2026-12-30T10:34:36.425Z",
@@ -457,15 +461,17 @@
       "id": "devfolio-makeathon-9",
       "name": "Makeathon 9.0",
       "url": "https://makeathon9.mlsctiet.com/",
-      "source": "devfolio",
+      "source": "mlh",
       "online": false,
-      "city": null,
-      "country": null,
-      "start_date": "2027-01-30T05:30:00+00:00",
-      "end_date": "2027-01-31T04:00:00+00:00",
+      "city": "Patiala",
+      "country": "Inde",
+      "start_date": "2027-01-30T01:11:11Z",
+      "end_date": "2027-01-31T21:00:00Z",
       "registration_deadline": "2027-01-15T18:29:00+00:00",
       "themes": [
-        "No Restrictions"
+        "Hardware",
+        "AI",
+        "Beginner"
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
@@ -552,9 +558,9 @@
       "online": false,
       "city": null,
       "country": null,
-      "start_date": "2027-01-06T03:00:00+00:00",
-      "end_date": "2027-01-07T10:15:00+00:00",
-      "registration_deadline": "2027-01-03T18:29:00+00:00",
+      "start_date": "2027-01-10T03:00:00+00:00",
+      "end_date": "2027-01-11T10:15:00+00:00",
+      "registration_deadline": "2027-01-09T18:29:00+00:00",
       "themes": [
         "No Restrictions"
       ],
@@ -633,6 +639,26 @@
       ],
       "prize": "$150",
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-27882",
+      "name": "HackEMinds 2027",
+      "url": "https://hackeminds2027.devpost.com/",
+      "source": "devpost",
+      "online": true,
+      "city": null,
+      "country": null,
+      "start_date": "2027-01-23T00:00:00+03:00",
+      "end_date": "2027-01-24T23:59:00+03:00",
+      "registration_deadline": "2027-01-24T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "DevOps",
+        "AI"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
       "needs_review": false
     },
     {
@@ -3729,6 +3755,102 @@
       "needs_review": false
     },
     {
+      "id": "devpost-32517",
+      "name": "CSC Kickstartathon",
+      "url": "https://csc-kickstartathon.devpost.com/",
+      "source": "devpost",
+      "online": true,
+      "city": null,
+      "country": null,
+      "start_date": "2027-01-02T00:00:00+03:00",
+      "end_date": "2027-02-01T23:59:00+03:00",
+      "registration_deadline": "2027-02-01T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "Social Good",
+        "Low/No Code"
+      ],
+      "prize": "$350",
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32520",
+      "name": "CureHacks 2027",
+      "url": "https://curehacks-2027.devpost.com/",
+      "source": "devpost",
+      "online": false,
+      "city": "The Fallser Club",
+      "country": null,
+      "start_date": "2027-01-09T00:00:00+03:00",
+      "end_date": "2027-01-10T23:59:00+03:00",
+      "registration_deadline": "2027-01-10T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "Health",
+        "Social Good"
+      ],
+      "prize": "$1,750",
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "devpost-32529",
+      "name": "TGH Innovation Sprint",
+      "url": "https://tgh-innovation-sprint.devpost.com/",
+      "source": "devpost",
+      "online": false,
+      "city": "TGH Innovation Center",
+      "country": null,
+      "start_date": "2027-02-23T00:00:00+03:00",
+      "end_date": "2027-02-23T23:59:00+03:00",
+      "registration_deadline": "2027-02-23T23:59:00+03:00",
+      "themes": [
+        "Beginner",
+        "Health",
+        "AI"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-beachhack-season-8",
+      "name": "BeachHack Season 8",
+      "url": "https://www.beachhack.in/",
+      "source": "mlh",
+      "online": false,
+      "city": "Thrissur",
+      "country": "Inde",
+      "start_date": "2027-02-05T19:00:00Z",
+      "end_date": "2027-02-07T18:00:00Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-bitcamp-1e-d04c",
+      "name": "Bitcamp",
+      "url": "https://bit.camp/",
+      "source": "mlh",
+      "online": false,
+      "city": "College Park",
+      "country": "États-Unis",
+      "start_date": "2027-03-26T01:11:11Z",
+      "end_date": "2027-03-28T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
       "id": "mlh-boilermake-xiv",
       "name": "Boilermake XIV",
       "url": "https://boilermake.org/",
@@ -3763,6 +3885,40 @@
       "needs_review": false
     },
     {
+      "id": "mlh-code-for-change-a8",
+      "name": "Code for Change",
+      "url": "https://code-4-change.com/",
+      "source": "mlh",
+      "online": false,
+      "city": "Gainesville",
+      "country": "États-Unis",
+      "start_date": "2027-01-30T16:00:00Z",
+      "end_date": "2027-01-31T22:00:00Z",
+      "registration_deadline": null,
+      "themes": [
+        "Hardware"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-conuhacksxi",
+      "name": "ConUHacksXI",
+      "url": "https://www.conuhacks.io/",
+      "source": "mlh",
+      "online": false,
+      "city": "Montreal",
+      "country": "Canada",
+      "start_date": "2027-02-06T13:00:00Z",
+      "end_date": "2027-02-07T23:00:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
       "id": "mlh-cruzhacks-ea",
       "name": "Cruzhacks",
       "url": "https://cruzhacks.com",
@@ -3779,6 +3935,22 @@
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-cuhackit-ba",
+      "name": "CUhackit",
+      "url": "https://cuhack.it/",
+      "source": "mlh",
+      "online": false,
+      "city": "Clemson",
+      "country": "États-Unis",
+      "start_date": "2027-02-20T15:00:00Z",
+      "end_date": "2027-02-21T20:30:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
       "needs_review": false
     },
     {
@@ -3834,6 +4006,38 @@
       "needs_review": false
     },
     {
+      "id": "mlh-diamondhacks-dc",
+      "name": "Diamondhacks",
+      "url": "https://diamondhacks.acmucsd.com/",
+      "source": "mlh",
+      "online": false,
+      "city": "La Jolla",
+      "country": "États-Unis",
+      "start_date": "2027-04-04T01:11:11Z",
+      "end_date": "2027-04-05T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-dotslash-10-0",
+      "name": "DotSlash 10.0",
+      "url": "https://hackatdotslash.co.in/",
+      "source": "mlh",
+      "online": false,
+      "city": "Surat, Gujarat, India - 395007",
+      "country": "Inde",
+      "start_date": "2027-02-20T01:11:11Z",
+      "end_date": "2027-02-21T22:30:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
       "id": "mlh-dragonhacks-91",
       "name": "DragonHacks",
       "url": "https://dragonhacks.xyz",
@@ -3875,6 +4079,22 @@
       "needs_review": false
     },
     {
+      "id": "mlh-hack-brown-2027",
+      "name": "Hack@Brown 2027",
+      "url": "https://hackatbrown.org/",
+      "source": "mlh",
+      "online": false,
+      "city": "Providence",
+      "country": "États-Unis",
+      "start_date": "2027-02-06T13:00:00Z",
+      "end_date": "2027-02-07T22:00:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
       "id": "mlh-hack-canada-2027",
       "name": "Hack Canada 2027",
       "url": "https://hackcanada.org",
@@ -3890,6 +4110,25 @@
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-hack_ncstate-e7",
+      "name": "Hack_NCState 2027",
+      "url": "https://hackncstate.org/",
+      "source": "mlh",
+      "online": false,
+      "city": "Raleigh",
+      "country": "États-Unis",
+      "start_date": "2027-02-06T14:00:00Z",
+      "end_date": "2027-02-07T21:00:00Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software",
+        "Hardware"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
       "needs_review": false
     },
     {
@@ -3911,6 +4150,56 @@
       "needs_review": false
     },
     {
+      "id": "mlh-hackbu-31",
+      "name": "HackBU",
+      "url": "https://hackbu.org/",
+      "source": "mlh",
+      "online": false,
+      "city": "Vestal",
+      "country": "États-Unis",
+      "start_date": "2027-01-30T15:00:00Z",
+      "end_date": "2027-01-31T21:00:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-hackduke-67",
+      "name": "HackDuke",
+      "url": "https://hackduke.org/",
+      "source": "mlh",
+      "online": false,
+      "city": "Durham",
+      "country": "États-Unis",
+      "start_date": "2027-02-06T14:00:00Z",
+      "end_date": "2027-02-07T21:00:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-hackhers-85",
+      "name": "HackHERS",
+      "url": "https://ruhackhers.org/",
+      "source": "mlh",
+      "online": false,
+      "city": "New Brunswick",
+      "country": "États-Unis",
+      "start_date": "2027-02-27T15:30:00Z",
+      "end_date": "2027-02-28T21:30:00Z",
+      "registration_deadline": null,
+      "themes": [
+        "Diversity"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
       "id": "mlh-hackhive-d1",
       "name": "HackHive",
       "url": "https://www.hackhive.ca/",
@@ -3927,6 +4216,129 @@
       "needs_review": false
     },
     {
+      "id": "mlh-hackillinois-92",
+      "name": "HackIllinois",
+      "url": "https://www.hackillinois.org/",
+      "source": "mlh",
+      "online": false,
+      "city": "Urbana",
+      "country": "États-Unis",
+      "start_date": "2027-02-26T19:00:00Z",
+      "end_date": "2027-02-28T21:00:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-hackku27",
+      "name": "HackKU27",
+      "url": "https://www.hackku.org/",
+      "source": "mlh",
+      "online": false,
+      "city": "Lawrence",
+      "country": "États-Unis",
+      "start_date": "2027-04-09T01:11:11Z",
+      "end_date": "2027-04-11T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software",
+        "Hardware",
+        "Beginner",
+        "High School"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-hacklytics-2027",
+      "name": "Hacklytics 2027",
+      "url": "https://hacklytics2027.web.app/",
+      "source": "mlh",
+      "online": false,
+      "city": "Atlanta",
+      "country": "États-Unis",
+      "start_date": "2027-02-26T22:00:00Z",
+      "end_date": "2027-02-28T23:00:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-hacktech-by-caltech-df",
+      "name": "Hacktech by Caltech",
+      "url": "https://hack.caltech.edu/",
+      "source": "mlh",
+      "online": false,
+      "city": "Pasadena",
+      "country": "États-Unis",
+      "start_date": "2027-02-26T06:00:00Z",
+      "end_date": "2027-02-28T21:00:00Z",
+      "registration_deadline": null,
+      "themes": [
+        "AI"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-hackudc",
+      "name": "HackUDC",
+      "url": "https://hackudc.com",
+      "source": "mlh",
+      "online": false,
+      "city": "A Coruña",
+      "country": "Espagne",
+      "start_date": "2027-02-26T22:00:00Z",
+      "end_date": "2027-02-28T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-hackville-2027",
+      "name": "Hackville 2027",
+      "url": "https://hackville.io/",
+      "source": "mlh",
+      "online": false,
+      "city": "Oakville",
+      "country": "Canada",
+      "start_date": "2027-02-20T15:00:00Z",
+      "end_date": "2027-02-20T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [
+        "Hardware"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-henhacks-30",
+      "name": "HenHacks",
+      "url": "https://www.henhackshackathon.com/",
+      "source": "mlh",
+      "online": false,
+      "city": "Newark",
+      "country": "États-Unis",
+      "start_date": "2027-03-06T01:11:11Z",
+      "end_date": "2027-03-07T09:30:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
       "id": "mlh-hoya-hacks-39",
       "name": "Hoya Hacks",
       "url": "https://www.hoyahacks.com/",
@@ -3940,6 +4352,42 @@
       "themes": [],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-impacthack-bristol",
+      "name": "ImpactHack Bristol",
+      "url": "https://impact-hack.com",
+      "source": "mlh",
+      "online": false,
+      "city": "Bristol",
+      "country": "Royaume-Uni",
+      "start_date": "2027-02-13T14:00:00Z",
+      "end_date": "2027-02-14T21:00:00Z",
+      "registration_deadline": null,
+      "themes": [
+        "AI"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-impacthack-mumbai",
+      "name": "ImpactHack Mumbai",
+      "url": "https://impact-hack.com",
+      "source": "mlh",
+      "online": false,
+      "city": "Mumbai",
+      "country": "Inde",
+      "start_date": "2027-02-13T18:00:00Z",
+      "end_date": "2027-02-14T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [
+        "AI"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
       "needs_review": false
     },
     {
@@ -3963,6 +4411,74 @@
       "needs_review": false
     },
     {
+      "id": "mlh-innovateher-58",
+      "name": "InnovateHer",
+      "url": "https://innovateherhacks.org/",
+      "source": "mlh",
+      "online": false,
+      "city": "West Lafayette",
+      "country": "États-Unis",
+      "start_date": "2027-02-13T13:00:00Z",
+      "end_date": "2027-02-14T22:40:00Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software",
+        "Diversity",
+        "Beginner"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-kent-hack-enough-8e",
+      "name": "Kent Hack Enough",
+      "url": "https://khe.io/",
+      "source": "mlh",
+      "online": false,
+      "city": "Kent",
+      "country": "États-Unis",
+      "start_date": "2027-03-06T15:00:00Z",
+      "end_date": "2027-03-07T21:00:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-la-hacks-27",
+      "name": "LA Hacks 27",
+      "url": "https://lahacks.com",
+      "source": "mlh",
+      "online": false,
+      "city": "Los Angeles",
+      "country": "États-Unis",
+      "start_date": "2027-04-16T01:11:11Z",
+      "end_date": "2027-04-18T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-leedshack-2027",
+      "name": "LeedsHack 2027",
+      "url": "https://leedshack.com/",
+      "source": "mlh",
+      "online": false,
+      "city": "Leeds",
+      "country": "Royaume-Uni",
+      "start_date": "2027-01-30T15:00:00Z",
+      "end_date": "2027-01-31T22:30:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
       "id": "mlh-lnmhacks-9-0",
       "name": "LNMHacks 9.0",
       "url": "https://lnmhacks.live",
@@ -3976,6 +4492,57 @@
       "themes": [],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-mac-a-thon-06",
+      "name": "Mac-a-Thon",
+      "url": "https://macathon.com/",
+      "source": "mlh",
+      "online": false,
+      "city": "Hamilton",
+      "country": "Canada",
+      "start_date": "2027-02-06T13:30:00Z",
+      "end_date": "2027-02-07T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software",
+        "AI"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-makeuoft-72",
+      "name": "MakeUofT",
+      "url": "http://makeuoft.ca/",
+      "source": "mlh",
+      "online": false,
+      "city": "Toronto",
+      "country": "Canada",
+      "start_date": "2027-02-13T14:00:00Z",
+      "end_date": "2027-02-14T21:00:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-marihacks-bc",
+      "name": "MariHacks",
+      "url": "https://www.marihacks.com/",
+      "source": "mlh",
+      "online": false,
+      "city": "Montreal",
+      "country": "Canada",
+      "start_date": "2027-04-09T01:11:11Z",
+      "end_date": "2027-04-10T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
       "needs_review": false
     },
     {
@@ -4008,6 +4575,24 @@
       "themes": [],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-polyhacks-2027",
+      "name": "PolyHacks 2027",
+      "url": "https://polyhacks.io",
+      "source": "mlh",
+      "online": false,
+      "city": "Montreal",
+      "country": "Canada",
+      "start_date": "2027-01-30T14:00:00Z",
+      "end_date": "2027-01-31T23:00:00Z",
+      "registration_deadline": null,
+      "themes": [
+        "Beginner"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
       "needs_review": false
     },
     {
@@ -4047,6 +4632,64 @@
       "needs_review": false
     },
     {
+      "id": "mlh-revolutionuc-d9",
+      "name": "RevolutionUC",
+      "url": "https://www.revolutionuc.com/",
+      "source": "mlh",
+      "online": false,
+      "city": "Cincinnati",
+      "country": "États-Unis",
+      "start_date": "2027-02-27T14:30:00Z",
+      "end_date": "2027-02-28T22:00:00Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software",
+        "AI"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-rockethacks-14",
+      "name": "RocketHacks",
+      "url": "https://www.rockethacks.org/",
+      "source": "mlh",
+      "online": false,
+      "city": "Toledo",
+      "country": "États-Unis",
+      "start_date": "2027-03-20T01:11:11Z",
+      "end_date": "2027-03-21T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software",
+        "AI",
+        "Beginner"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-rosehack-22",
+      "name": "RoseHack",
+      "url": "https://rosehackucr.com/",
+      "source": "mlh",
+      "online": false,
+      "city": "Riverside",
+      "country": "États-Unis",
+      "start_date": "2027-01-30T13:00:00Z",
+      "end_date": "2027-01-31T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [
+        "Diversity",
+        "Beginner"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
       "id": "mlh-sb-hacks-xiii",
       "name": "SB Hacks XIII",
       "url": "https://sbhacks.com/",
@@ -4065,6 +4708,22 @@
       "needs_review": false
     },
     {
+      "id": "mlh-sf-hacks-8c",
+      "name": "SF Hacks",
+      "url": "https://sfhacks.io",
+      "source": "mlh",
+      "online": false,
+      "city": "San Francisco",
+      "country": "États-Unis",
+      "start_date": "2027-02-19T17:00:00Z",
+      "end_date": "2027-02-21T21:00:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
       "id": "mlh-shehacks-11",
       "name": "SheHacks+ 11",
       "url": "https://www.shehacks.ca/",
@@ -4080,6 +4739,38 @@
       ],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-spartahack-02",
+      "name": "SpartaHack",
+      "url": "https://www.spartahack.com/",
+      "source": "mlh",
+      "online": false,
+      "city": "East Lansing",
+      "country": "États-Unis",
+      "start_date": "2027-02-06T01:11:11Z",
+      "end_date": "2027-02-07T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-tamuhack-2027",
+      "name": "TAMUhack 2027",
+      "url": "https://th27.tamuhack.org/",
+      "source": "mlh",
+      "online": false,
+      "city": "College Station",
+      "country": "États-Unis",
+      "start_date": "2027-01-30T14:00:00Z",
+      "end_date": "2027-01-31T22:30:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
       "needs_review": false
     },
     {
@@ -4123,6 +4814,40 @@
       "needs_review": false
     },
     {
+      "id": "mlh-ticket-to-hack",
+      "name": "Ticket to Hack",
+      "url": "https://ticket-to-hack.vercel.app/",
+      "source": "mlh",
+      "online": false,
+      "city": "Charlottesville",
+      "country": "États-Unis",
+      "start_date": "2027-02-20T13:00:00Z",
+      "end_date": "2027-02-21T18:30:00Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-ugahacks-ec",
+      "name": "UGAHacks",
+      "url": "https://12.ugahacks.com/",
+      "source": "mlh",
+      "online": false,
+      "city": "Athens",
+      "country": "États-Unis",
+      "start_date": "2027-02-05T22:00:00Z",
+      "end_date": "2027-02-07T20:30:00Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
       "id": "mlh-uofthacks-99",
       "name": "UofTHacks",
       "url": "https://uofthacks.com/",
@@ -4152,6 +4877,62 @@
       "themes": [],
       "prize": null,
       "found_at": "2026-12-26T12:43:39.530Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-wehack-36",
+      "name": "WEHack",
+      "url": "https://www.wehackutd.com/",
+      "source": "mlh",
+      "online": false,
+      "city": "Richardson",
+      "country": "États-Unis",
+      "start_date": "2027-04-10T01:11:11Z",
+      "end_date": "2027-04-11T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-wichacks-0e",
+      "name": "WiCHacks",
+      "url": "https://wichacks.io/",
+      "source": "mlh",
+      "online": false,
+      "city": "Rochester",
+      "country": "États-Unis",
+      "start_date": "2027-02-27T15:00:00Z",
+      "end_date": "2027-02-28T21:00:00Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software",
+        "Diversity",
+        "Beginner"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
+      "needs_review": false
+    },
+    {
+      "id": "mlh-yhack-94",
+      "name": "YHack",
+      "url": "https://yhack.org",
+      "source": "mlh",
+      "online": false,
+      "city": "New Haven",
+      "country": "États-Unis",
+      "start_date": "2027-03-26T01:11:11Z",
+      "end_date": "2027-03-28T23:59:59Z",
+      "registration_deadline": null,
+      "themes": [
+        "Software",
+        "Hardware",
+        "AI"
+      ],
+      "prize": null,
+      "found_at": "2027-01-02T10:11:38.163Z",
       "needs_review": false
     },
     {
